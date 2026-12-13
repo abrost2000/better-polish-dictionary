@@ -210,6 +210,25 @@ def parse_sense(s):
     return sense
 
 
+DERIVATION_TAGS = {"diminutive", "augmentative", "endearing", "pejorative", "derogatory",
+                   "abbreviation", "acronym", "initialism", "clipping", "misspelling",
+                   "nonstandard", "female", "male"}
+GRAMMAR_TAGS = {"nominative", "genitive", "dative", "accusative", "instrumental", "locative",
+                "vocative", "singular", "plural", "first-person", "second-person",
+                "third-person", "present", "past", "future", "conditional", "imperative",
+                "participle", "noun-from-verb", "comparative", "superlative", "impersonal",
+                "adverbial", "infinitive", "virile", "nonvirile"}
+
+
+def is_inflection_link(tags):
+    """'genitive singular of X' yes; 'diminutive of X' / 'female equivalent of X' no:
+    those are separate words with their own entries, not forms of X."""
+    t = set(tags)
+    if t & DERIVATION_TAGS:
+        return False
+    return bool(t & GRAMMAR_TAGS)
+
+
 def import_wiktionary(conn):
     path = DATA / "kaikki/kaikki-polish.jsonl.gz"
     log(f"Wiktionary: reading {path.name}")
@@ -225,10 +244,12 @@ def import_wiktionary(conn):
             real = []
             for s in e.get("senses", []):
                 if s.get("form_of") or "form-of" in s.get("tags", []):
-                    for fo in s.get("form_of") or []:
-                        if fo.get("word"):
-                            tags = [t for t in s.get("tags", []) if t != "form-of"]
-                            wikt_forms.append((word, fo["word"], pos, " ".join(tags)))
+                    tags = [t for t in s.get("tags", [])
+                            if t not in ("form-of", "error-unrecognized-form")]
+                    if is_inflection_link(tags):
+                        for fo in s.get("form_of") or []:
+                            if fo.get("word"):
+                                wikt_forms.append((word, fo["word"], pos, " ".join(tags)))
                     continue
                 if "no-gloss" in s.get("tags", []):
                     continue
