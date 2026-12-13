@@ -1,316 +1,115 @@
-# BetterOfflineDict
+# Better Polish Dictionary
 
-A comprehensive Czech-English offline dictionary with full morphological coverage. Look up **any inflected Czech word form** -- not just the base dictionary form.
+A Polish–English offline dictionary for learners, with **full inflection coverage**: look up
+any form a word takes in a real text (*psa*, *ludzi*, *zrobiłabym*, *wiedźminowi*) and land
+on the right entry (*pies*, *człowiek*, *zrobić*, *wiedźmin*), with the grammar of that form
+shown (*gen./acc. sg.*, *conditional sg. fem. 1st person*).
 
-Built for Czech learners who read on Kindle, KOReader, or in the browser with Yomitan.
+Polish nouns have up to 14 case forms and verbs dozens of forms, so a dictionary that only
+knows base forms fails you on most words in a novel. This one doesn't.
 
-## Why this exists
+Formats: **Yomitan** (pop-up dictionary in the browser) now; **Kindle** in progress.
 
-Most Czech-English dictionaries only let you look up the base form (lemma) of a word. But Czech has rich morphology -- a single noun can have 14 forms, a verb dozens. If you're reading a Czech book and encounter "městech", you need to know it's a form of "město" (city). This dictionary handles that automatically.
+Adapted from [better-czech-dictionary](https://github.com/Mycheze/better-czech-dictionary)
+by Mycheze, following its porting guide. The design is the same; the code was rewritten
+for Polish (see [What differs from the Czech project](#what-differs-from-the-czech-project)).
 
 ## What's inside
 
-- **153,000+ lemmas** with English definitions
-- **16.9 million inflection mappings** (via MorfFlex CZ 2.1, plus harvested colloquial forms) so every word form resolves to its definition
-- **2.4 million unique lookupable forms**
-- **41,000+ Czech-English sentence pairs** from Tatoeba
+- **114,000 entries** with English definitions
+- **2 million inflected forms** linked to their entry, each with its grammatical description
+- **Gender** on nouns (masculine personal / animate / inanimate, feminine, neuter, plural-only)
+- **Aspect** on verbs, with the aspect partner (*robić* impf. ↔ *zrobić* pf.)
+- Usage labels (archaic, colloquial, vulgar…), pronunciation (IPA), short etymologies
+- Example sentences from Wiktionary, and from Tatoeba for entries that had none
 
-Data sources:
-| Source | Entries | What it provides |
-|--------|---------|-----------------|
-| English Wiktionary (via kaikki.org) | 69,770 | Rich definitions, examples, etymology, pronunciation |
-| Svobodne Slovniky | 67,999 | Broad vocabulary coverage |
-| DeepSeek-generated | 13,819 | Gap-filling for words found in books and YouTube captions |
-| Claude-generated | 9,202 | Gap-filling for words found in TV-show subtitles (colloquial, dialect, period vocabulary) |
-| MorfFlex CZ 2.1 | 16.8M mappings | Inflected form -> lemma resolution |
-| Tatoeba | 41,869 pairs | Czech-English sentence examples |
+| Source | What it provides | Licence |
+|---|---|---|
+| English Wiktionary, via [kaikki.org](https://kaikki.org/dictionary/Polish/) | ~100k entries: definitions, examples, gender, aspect, IPA | CC BY-SA |
+| [PoliMorf](http://zil.ipipan.waw.pl/PoliMorf) (SGJP + Morfologik) | form → lemma table, 5.3M forms | BSD-2 |
+| [FreeDict pol-eng](https://freedict.org/) | ~14k extra words Wiktionary lacks | see FreeDict |
+| [Tatoeba](https://tatoeba.org/) via manythings.org | 53k Polish–English sentence pairs | CC BY 2.0 FR |
 
-Coverage was verified against ~3.6M tokens of subtitles from 66 Czech TV shows
-and films: **98.6% of all tokens** and **99.99% of real words** (excluding
-proper nouns, foreign dialogue, and typos) resolve to a definition.
+**Coverage:** on Sapkowski's *Ostatnie życzenie* (73k words), the dictionary resolves
+**94.5% of all words** before any gap-filling. Almost everything missing is character and
+place names, the Witcher's invented "Elder Speech", and a few hundred real words that
+gap-filling is meant to add (see [Status](#status)).
 
-## Download
+## Using it in Yomitan
 
-Go to the [**Releases**](../../releases) page and download the format you need:
+1. Install [Yomitan](https://yomitan.wiki/) in your browser.
+2. Build the dictionary (below), or download the zip from Releases if one is published.
+3. Yomitan → Settings → *Dictionaries* → *Import* → choose `build/Polish-English-yomitan.zip`.
+   The import takes a few minutes (2 million forms).
+4. Settings → *General* → set the language to **Polish**.
+5. Hover over a Polish word while holding Shift.
 
-### StarDict (for KOReader / GoldenDict)
-Download the `.zip` file containing `Czech-English.dict.dz`, `Czech-English.idx`, and `Czech-English.ifo`. Copy the three files to your device's StarDict dictionary directory:
-- **KOReader**: `/koreader/data/dict/` or use the dictionary manager in Settings
-- **GoldenDict**: Add the directory in Edit > Dictionaries
+Inflected forms show as a link to the base word with the form's grammar, followed by the
+full entry. Yomitan's Anki button can turn any lookup into a flashcard (via AnkiConnect).
 
-### Kindle
-Download the MOBI file and transfer it to your Kindle. The dictionary uses Kindle's native `<idx:infl>` markup, so all inflected forms resolve to the correct entry without needing separate entries per form.
+## Building it yourself
 
-To sideload: connect your Kindle via USB and copy the `.mobi` file to the `documents/dictionaries/` folder. Then select it as your default Czech dictionary in Settings > Language & Dictionaries.
+Needs only Python 3.10+; no extra packages.
 
-> **Note**: Building MOBI from source requires [kindlegen](https://archive.org/details/kindlegen-2.9) (Amazon's Kindle dictionary compiler).
-
-### Yomitan (browser extension)
-Download the `.zip` file and import it directly in Yomitan (Settings > Dictionaries > Import). Works in any browser where Yomitan is installed -- hover over Czech words on any webpage to see definitions.
-
-## Build from source
-
-If you want to build the dictionary yourself (e.g., to customize it or add your own texts):
-
-### Prerequisites
-
-- Python 3.10+
-- `dictzip` for StarDict compression: `sudo apt install dictzip`
-- `ebook-convert` from [Calibre](https://calibre-ebook.com/) (only needed for processing ebooks)
-- [Majka](https://nlp.fi.muni.cz/ma/) morphological analyzer binary + `majka.w-lt` dictionary (for text processing)
-
-### 1. Download data sources
-
-```bash
-# Kaikki.org Wiktionary Czech data
-mkdir -p data/kaikki
-wget -O data/kaikki/kaikki-czech-en.jsonl.gz "https://kaikki.org/dictionary/Czech/kaikki.org-dictionary-Czech.jsonl.gz"
-gunzip -k data/kaikki/kaikki-czech-en.jsonl.gz
-
-# Svobodne Slovniky English-Czech
-mkdir -p data/svobodne
-wget -O data/svobodne/en-cs-source.tar.gz "https://dl.cihar.com/slovnik/stardict-english-czech-latest-source.tar.gz"
-tar xzf data/svobodne/en-cs-source.tar.gz -C data/svobodne/
-
-# Tatoeba Czech-English sentence pairs
-mkdir -p data/tatoeba
-wget -O data/tatoeba/ces-eng.zip "https://www.manythings.org/anki/ces-eng.zip"
-unzip -o data/tatoeba/ces-eng.zip -d data/tatoeba/
-
-# MorfFlex CZ 2.1 (requires accepting CC BY-NC-SA 4.0 license)
-# Download manually from: https://lindat.mff.cuni.cz/repository/xmlui/handle/11234/1-5833
-mkdir -p data/morfflex
-# Place czech-morfflex-2.1.tsv.xz in data/morfflex/
+```sh
+python3 download_data.py              # ~230 MB into data/
+python3 build_dictionary.py           # builds dictionary.db (~1 minute)
+python3 exporters/export_yomitan.py   # writes build/Polish-English-yomitan.zip
 ```
 
-### 2. Build the database
+Checking it:
 
-```bash
-python3 build_dictionary.py          # Import all sources
-python3 build_dictionary.py --stats  # Check statistics
-```
-
-### 2c. Re-run MorfFlex after adding entries
-
-`import_morfflex` only expands lemmas that exist at the time it runs, and it runs
-last in step 2 — so any entry added later (steps 4-6 below) has no paradigm and is
-only findable in its exact dictionary form. After any run that adds entries:
-
-```bash
-python3 tools/refresh_morfflex.py           # incremental: only lemmas that need it
-python3 tools/refresh_morfflex.py --report  # show what is missing, change nothing
-```
-
-### 3. Export
-
-```bash
-# StarDict (KOReader / GoldenDict)
-python3 exporters/export_stardict.py
-# Output: output/stardict/Czech-English.{dict.dz,idx,ifo}
-
-# Kindle MOBI (requires kindlegen)
-python3 exporters/export_kindle.py
-# Output: output/kindle/Czech-English.mobi
-
-# Yomitan (browser extension)
-python3 exporters/export_yomitan.py
-# Output: output/yomitan/Czech-English.zip
-```
-
-### 4. (Optional) Expand coverage with your own texts
-
-The pipeline can process Czech texts to find words missing from the dictionary and generate definitions using the DeepSeek API:
-
-```bash
-pip install openai
-export DEEPSEEK_API_KEY="your-key-here"
-
-# Process a single text file
-python3 processing/process_text.py my_book.txt --generate
-
-# Process all ebooks in books/ directory
-python3 processing/process_books.py --generate --reimport-morfflex
-
-# Re-export after adding new entries
-python3 exporters/export_stardict.py
-```
-
-### 5. (Optional) Expand coverage with the YouTube corpus
-
-To cover casual internet Czech, the pipeline can harvest subtitles from a wide
-set of Czech YouTube channels and fold the vocabulary into the dictionary. The
-curated channel list lives in `data/youtube_channels.tsv` (100 channels balanced
-across vlogs, gaming, travel, news, food, tech, history and learner content);
-downloaded subtitles land in `youtube_corpus/`, which is gitignored.
-
-```bash
-pip install yt-dlp openai
-
-# 1. Download subtitles (100 videos/channel, resumable, ~1.5 h with 5 workers)
-python3 processing/download_yt_subs.py --workers 5
-python3 processing/download_yt_subs.py --status        # progress summary
-python3 processing/download_yt_subs.py --retry-failed  # re-attempt failures
-
-# 2. Parse subtitles into a corpus + word statistics
-python3 processing/build_yt_corpus.py
-
-# 3. Inspect the coverage gap without spending anything
-python3 processing/process_yt_corpus.py --report
-
-# 4a. Screen and generate through the DeepSeek API
-python3 processing/process_yt_corpus.py --screen --generate
-
-# 4b. ...or hand the same work to a swarm of Claude agents
-python3 processing/dump_yt_candidates.py          # candidates + contexts
-python3 processing/yt_swarm.py shard-screen       # -> shards + INSTRUCTIONS.md
-#   run one agent per shard, writing shard_NNN.out.json
-python3 processing/yt_swarm.py merge-screen
-python3 processing/yt_swarm.py shard-gen          # -> shards + INSTRUCTIONS.md
-#   run one agent per shard, writing shard_NNN.out.json
-python3 processing/yt_swarm.py merge-gen
-python3 processing/apply_yt_results.py            # write to DB + measure
-```
-
-Each sharding command also drops the worker brief the agents follow into the
-shard directory as `INSTRUCTIONS.md`; the briefs are tracked in
-`processing/prompts/` (`swarm_screen_words.md`, `swarm_gen_entries.md`).
-
-Both paths write to the same two caches (`screen_results.json`,
-`generated_entries.json`), so they are interchangeable and resumable. The swarm
-path exists because reasoning-model APIs charge for hidden reasoning tokens,
-which dominated the cost of screening ~20k words.
-
-Two details make this work on auto-generated captions:
-
-- **Only genuinely Czech videos are used.** YouTube auto-translates captions
-  into ~150 languages, so a `cs` caption track on an English video is machine
-  translation, not Czech speech. The downloader passes
-  `--match-filters "language ~= '^cs'"` so only videos whose original audio is
-  Czech are kept.
-- **Captions are read as `json3`, not VTT.** YouTube's auto-caption VTT repeats
-  the previous line in every cue; scraping it naively inflates word counts about
-  3x and corrupts the frequency statistics the filters depend on.
-
-Noise is removed in layers, cheapest first (see `processing/yt_word_filter.py`):
-Czech orthography rules, then **cross-channel dispersion** (a real word appears
-across many unrelated channels; ASR garbage and in-jokes stay local), then a
-capitalization test for proper nouns, then a DeepSeek screening pass that sorts
-survivors into real word / proper noun / foreign / ASR error.
-
-Confirmed colloquial forms are linked to their standard headword rather than
-given their own entry, so `cejtím` resolves to `cítit` and `tohodle` to `tenhle`
-without duplicating the dictionary.
-
-### 6. (Optional) Expand coverage with TV-show subtitles
-
-`processing/process_show_subs.py` folds a directory of show subtitles (one
-folder per show, `.vtt`/`.srt`/`.txt`, zips included, duplicates deduped by
-content) into the dictionary. Broadcast subs are human-made, so the noise is
-proper nouns, Slovak dialogue and colloquial spellings rather than ASR errors;
-dispersion is measured across shows instead of channels.
-
-The LLM steps are decoupled from the script so any model (an API loop or a
-swarm of Claude agents) can do them:
-
-```bash
-# 1. Coverage report, overall and per show
-python3 processing/process_show_subs.py --dir ~/Subtitles --per-show
-
-# 2. Export filtered candidates (word, contexts, dispersion, caps ratio)
-python3 processing/process_show_subs.py --dir ~/Subtitles \
-        --export-candidates candidates.json
-
-# 3. Screen candidates and generate entries with the model of your choice
-#    (briefs to hand the model: processing/prompts/), producing
-#    screen.json ({word: {"c": category, "lemma": headword}})
-#    and entries.json ({lemma: entry_json})
-
-# 4. Import, link colloquial forms, and measure final coverage
-python3 processing/process_show_subs.py --dir ~/Subtitles \
-        --import-screen screen.json --import-entries entries.json --per-show
-```
-
-The 2026-08 run over 66 shows (~3.6M tokens, 1,046 subtitle files) screened
-20,592 candidate forms with a swarm of 52 Claude Sonnet agents and generated
-9,202 new entries with 117 more, lifting real-word token coverage to 99.99%.
-
-## Project structure
-
-```
-build_dictionary.py          - Import data sources into SQLite database
-exporters/
-    export_stardict.py       - Export to StarDict format (KOReader / GoldenDict)
-    export_kindle.py         - Export to Kindle MOBI format
-    export_yomitan.py        - Export to Yomitan format (browser extension)
-processing/
-    process_text.py          - Process Czech text, find gaps, generate definitions
-    process_books.py         - Batch-process ebook files
-    process_subs.py          - Batch-process subtitle files
-    scrape_czech_subs.py     - Scrape Czech YouTube subtitles
-    download_yt_subs.py      - Download subs for the curated channel list
-    build_yt_corpus.py       - Parse subs into corpus + word/dispersion stats
-    yt_word_filter.py        - Orthography filters + screening prompt
-    dump_yt_candidates.py    - Dump candidate words with contexts
-    process_yt_corpus.py     - Screen + generate via the DeepSeek API
-    yt_swarm.py              - Shard/merge the same work for agent workers
-    prompts/                 - Worker briefs handed to screening/generating agents
-    apply_yt_results.py      - Write screened/generated results to the DB
-    process_show_subs.py     - Fold TV-show subtitle directories into the DB
-tools/
-    test_dictionary.py       - Look up words; coverage AND entry-quality figures
-    build_phrase_links.py    - Index component words -> multi-word entries
-    merge_svobodne_senses.py - Recover Svobodné glosses the import discarded
-    audit_entries.py         - Flag thin entries, ranked by corpus frequency
-    audit_swarm.py           - Shard/merge the re-audit work for agent workers
-    probe_stardict.py        - Assert real lookups in the built StarDict index
-    build_channel_list.py    - Rebuild data/youtube_channels.tsv from the sheet
-    parse_cs_txt.py          - Czech text tokenizer / frequency analyzer
-    known_analyzer.py        - Vocabulary coverage analyzer
-    sentence_coverage.py     - Sentence-level coverage analysis
-docs/
-    PORTING.md               - Building this for another language
-    ARCHITECTURE.md          - Technical design and schema
-    PIPELINE.md              - Text processing pipeline design
-    PLAN.md                  - Implementation plan
-    RESEARCH.md              - Data source research
-    porting/                 - Worked build prompts for Dutch and German
+```sh
+python3 tools/lookup.py word psa zrobiłabym ludzi
+python3 tools/lookup.py coverage some-book.epub     # % of words covered + top missing words
+python3 build_dictionary.py --stats
 ```
 
 ## How it works
 
-1. **Import** definitions from Wiktionary (via kaikki.org) and Svobodne Slovniky into a SQLite database
-2. **Import** 16.8M inflection mappings from MorfFlex CZ 2.1, linking every word form to its lemma
-3. **Gap-fill** by processing real Czech texts (books, subtitles) to find missing words, then generating definitions via LLM
-4. **Export** to multiple formats (StarDict, Kindle MOBI, Yomitan), each using the optimal strategy for that platform
+- `build_dictionary.py` reads all sources into one SQLite database, `dictionary.db`:
+  an `entries` table (lemma, part of speech, gender, aspect, full entry as JSON) and an
+  `inflections` table (form → lemma, with PoliMorf grammar tags).
+- Forms are only linked to entries of a matching part of speech, so *najlepszy* goes to the
+  adjective *dobry* and not to the surname *Dobry*.
+- Entries written during gap-filling are stored in `generated/*.jsonl` (tracked in git), so
+  a rebuild from scratch keeps them. `build_dictionary.py --refresh` re-imports them and
+  relinks inflections.
+- Exporters read only the database. Yomitan gets one full entry per lemma plus a tiny
+  "deinflection" entry per form pointing to it.
 
-The cross-reference resolver handles Wiktionary entries like "inflection of X" by inlining the actual definition from X, so you get real definitions instead of grammatical labels.
+```
+download_data.py          fetch sources into data/
+build_dictionary.py       sources → dictionary.db
+pldict.py                 shared helpers: lookups, reading EPUBs, grammar-tag descriptions
+exporters/export_yomitan.py
+tools/lookup.py           look up words, measure coverage of a book
+generated/                gap-filled entries (JSON lines)
+PLAN.md                   build plan and decisions
+```
 
-## Building this for another language
+## Status
 
-The design ports cleanly -- SQLite source of truth, bulk form->lemma table, LLM
-gap-filling, three exporters -- but the data sources and grammar fields do not.
-[`docs/PORTING.md`](docs/PORTING.md) lists what has to be swapped, where Czech
-is hardcoded, and how the corpus and agent-swarm phases translate. Two worked
-build prompts (Dutch, German) are in [`docs/porting/`](docs/porting/).
+- [x] Core dictionary: Wiktionary + PoliMorf + FreeDict + Tatoeba
+- [x] Yomitan export
+- [ ] Gap-filling from books: find unresolved words in an EPUB, write entries for the real
+      ones (archaic Polish included, invented fantasy words skipped; names get grammar-only
+      entries, no descriptions, to avoid spoilers)
+- [ ] Kindle export (needs kindlegen from Amazon's Kindle Previewer)
 
-## License
+## What differs from the Czech project
 
-This project combines data under different licenses:
+- **Inflections:** PoliMorf instead of MorfFlex CZ. PoliMorf has a permissive BSD licence and
+  also replaces the separate runtime lemmatizer (Majka), since it already maps every form to
+  its lemma.
+- **Gap-filling** is done by an AI coding agent working in the repo (the Czech project's
+  "agent swarm" route) instead of calls to the DeepSeek API, so no API key is needed.
+- No Calibre dependency: EPUBs are read directly.
+- No StarDict/KOReader export yet (easy to add if wanted).
+- Grammar fields carry over unchanged (both languages are Slavic): gender with the
+  masculine personal/animate/inanimate split, and verb aspect with partner.
 
-- **Code**: MIT
-- **Wiktionary data** (via kaikki.org): CC BY-SA 3.0
-- **Svobodne Slovniky**: GPL
-- **MorfFlex CZ 2.1**: CC BY-NC-SA 4.0 (non-commercial use only)
-- **Tatoeba**: CC BY 2.0
-- **DeepSeek-generated entries**: No additional restrictions
+## Licence
 
-Because MorfFlex is CC BY-NC-SA 4.0, **pre-built dictionary files that include MorfFlex inflection data are for non-commercial use only**.
-
-## Credits
-
-- [MorfFlex CZ](https://ufal.mff.cuni.cz/morfflex) by the Institute of Formal and Applied Linguistics, Charles University
-- [Kaikki.org](https://kaikki.org/) for structured Wiktionary data extracts
-- [Svobodne Slovniky](https://www.slovnik.cz/) by Michal Cihar
-- [Tatoeba](https://tatoeba.org/) community for sentence pairs
-- [Majka](https://nlp.fi.muni.cz/ma/) morphological analyzer by NLP Centre, Masaryk University
-- [DeepSeek](https://www.deepseek.com/) for LLM-generated gap-filling definitions
+Code: MIT (see `LICENSE`, inherited from the Czech project). The built dictionary contains
+Wiktionary content and is therefore CC BY-SA; see the source table above for the other data.

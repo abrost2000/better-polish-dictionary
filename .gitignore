@@ -1,49 +1,6 @@
-# API keys and secrets
-deepseek_key.txt
-*.key
-*.secret
-
-# Python
+data/
+build/
+*.db
+*.db-journal
 __pycache__/
-*.pyc
-.venv/
-
-# Large data downloads (see README for how to obtain these)
-data/*
-!data/youtube_channels.tsv
-MorfFlex*.zip
-
-# Majka binary + dictionary (platform-specific, see README)
-majka
-majka.w-lt
-
-# Build artifacts
-dictionary.db
-output/
-
-# Books and copyrighted content
-books/
-books_corpus.txt
-
-# Subtitle files and corpora
-1k_sub_files/
-scraped_subs/
-subs_corpus.txt
-
-# YouTube corpus: thousands of downloaded subtitle files + derived artifacts.
-# The curated channel list (data/youtube_channels.tsv) IS tracked -- see README.
-youtube_corpus/
-
-# Personal files
-known_words.txt
-Zaklinac*
-*_analysis.json
-
-# Claude Code local settings
-.claude/
-
-# Database backups
-*.bak
-
-# TV-show subtitle run artifacts (candidates/screen/entries JSON)
-show_subs_cache/
+.DS_Store
