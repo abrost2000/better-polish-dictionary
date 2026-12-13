@@ -8,7 +8,7 @@ shown (*gen./acc. sg.*, *conditional sg. fem. 1st person*).
 Polish nouns have up to 14 case forms and verbs dozens of forms, so a dictionary that only
 knows base forms fails you on most words in a novel. This one doesn't.
 
-Formats: **Yomitan** (pop-up dictionary in the browser) now; **Kindle** in progress.
+Formats: **Yomitan** (pop-up dictionary in the browser) and **Kindle**.
 
 Adapted from [better-czech-dictionary](https://github.com/Mycheze/better-czech-dictionary)
 by Mycheze, following its porting guide. The design is the same; the code was rewritten
@@ -46,6 +46,28 @@ junk in the ebook file.
 
 Inflected forms show as a link to the base word with the form's grammar, followed by the
 full entry. Yomitan's Anki button can turn any lookup into a flashcard (via AnkiConnect).
+
+## Using it on a Kindle
+
+1. Connect the Kindle by USB and copy `Polish-English.mobi` into its `documents/dictionaries/`
+   folder. Kindles from 2024 on don't appear as a drive on a Mac; use the open-source
+   [OpenMTP](https://openmtp.ganeshrvel.com/) to copy the file.
+2. Eject, then open a Polish book and long-press a word. In the pop-up, tap the dictionary
+   name and choose **Polish-English** (the book must be marked as Polish; most are).
+
+Inflected forms open their base entry (*psa* → *pies*).
+
+Building the Kindle file needs Amazon's `kindlegen`. It is no longer distributed alone;
+it ships inside Kindle Previewer. You don't have to install the app, just extract the compiler:
+
+```sh
+brew fetch --cask kindle-previewer
+pkgutil --expand-full ~/Library/Caches/Homebrew/downloads/*KindlePreviewer4.pkg data/kindle-previewer/expanded
+python3 exporters/export_kindle.py      # finds kindlegen there; compiling takes a while
+```
+
+On Apple Silicon Macs kindlegen (an Intel program) needs Rosetta 2:
+`sudo softwareupdate --install-rosetta --agree-to-license`.
 
 ## Building it yourself
 
@@ -110,6 +132,7 @@ download_data.py          fetch sources into data/
 build_dictionary.py       sources → dictionary.db
 pldict.py                 shared helpers: lookups, reading EPUBs, grammar-tag descriptions
 exporters/export_yomitan.py
+exporters/export_kindle.py
 tools/lookup.py           look up words, measure coverage of a book
 processing/find_gaps.py   list a book's unresolved words, grouped for gap-filling
 processing/add_entries.py turn reviewed word/name lists into generated/ entries
@@ -122,7 +145,7 @@ PLAN.md                   build plan and decisions
 - [x] Core dictionary: Wiktionary + PoliMorf + FreeDict + Tatoeba
 - [x] Yomitan export
 - [x] Gap-filling from books — done for *Ostatnie życzenie* (Witcher 1)
-- [ ] Kindle export (needs kindlegen from Amazon's Kindle Previewer)
+- [x] Kindle export
 
 ## What differs from the Czech project
 

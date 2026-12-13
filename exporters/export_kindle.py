@@ -41,7 +41,9 @@ def find_kindlegen():
     found = shutil.which("kindlegen")
     if found:
         return found
-    for pattern in ("/Applications/Kindle Previewer*.app/Contents/lib/fc/bin/kindlegen",
+    # extracted without installing (see README): data/kindle-previewer/expanded/...
+    local = str(pldict.ROOT / "data/kindle-previewer/expanded/**/kindlegen")
+    for pattern in (local, "/Applications/Kindle Previewer*.app/Contents/lib/fc/bin/kindlegen",
                     "/Applications/Kindle Previewer*.app/Contents/**/kindlegen"):
         hits = glob.glob(pattern, recursive=True)
         if hits:
@@ -146,6 +148,8 @@ def write_opf(files, n_entries, n_forms):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-compile", action="store_true")
+    ap.add_argument("--sample", type=int, metavar="N",
+                    help="quick test build with only every N-th entry")
     args = ap.parse_args()
     t0 = time.time()
     conn = pldict.connect()
@@ -156,6 +160,8 @@ def main():
             "SELECT lemma, lemma_lc, pos, entry_json, source FROM entries ORDER BY lemma_lc, pos"):
         ent = json.loads(js)
         if not ent.get("senses"):
+            continue
+        if args.sample and hash(lemma_lc) % args.sample and lemma_lc not in ("pies", "dom", "zrobić"):
             continue
         by_lemma[lemma_lc].append(len(entries))
         entries.append([lemma, pos, entry_html(ent, source), set()])
