@@ -1,0 +1,594 @@
+{"lemma": "adeptka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(female) adept, apprentice, novice"}], "gender": "f"}
+{"lemma": "alp", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "alp (vampire-like nightmare demon of Germanic folklore)", "labels": ["folklore"]}], "gender": "m_pers"}
+{"lemma": "angreński", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "of Angren (adjective from the place name)"}]}
+{"lemma": "antyludzki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "anti-human"}]}
+{"lemma": "antymagiczny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "anti-magic"}]}
+{"lemma": "arogantka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "arrogant woman"}], "gender": "f"}
+{"lemma": "babuleńka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "granny, little old woman", "labels": ["affectionate"]}], "gender": "f"}
+{"lemma": "beczułka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "keg, small barrel"}], "gender": "f"}
+{"lemma": "bobołak", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "bogeyman", "labels": ["folklore"]}]}
+{"lemma": "bruxa", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "bruxa (vampire of Portuguese folklore)", "labels": ["folklore"]}]}
+{"lemma": "bukłaczek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "small wineskin, flask", "labels": ["archaic", "diminutive"]}], "gender": "m_inan"}
+{"lemma": "burdałak", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "vampire, ghoul (Slavic folklore)", "labels": ["folklore"]}]}
+{"lemma": "bytność", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "presence, stay (somewhere)", "labels": ["formal"]}], "gender": "f"}
+{"lemma": "cacanka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "trinket, toy (cacanki-obiecanki – empty promises)"}], "gender": "f"}
+{"lemma": "calowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "inch, one-inch"}]}
+{"lemma": "calutki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "whole, entire", "labels": ["diminutive"]}]}
+{"lemma": "ceberek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(wooden) bucket, small tub"}], "gender": "m_inan"}
+{"lemma": "cechowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "guild (relating to a craft guild)"}]}
+{"lemma": "celnie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "accurately, to the point"}]}
+{"lemma": "chlewik", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "pigsty, small shed"}], "gender": "m_inan"}
+{"lemma": "chrapliwie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "hoarsely, raspily"}]}
+{"lemma": "cichutki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "very quiet", "labels": ["diminutive"]}]}
+{"lemma": "ciemek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "only in: po ciemku – in the dark"}], "gender": "m_inan"}
+{"lemma": "ciemnorudy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "dark red, auburn"}]}
+{"lemma": "cieniutki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "very thin", "labels": ["diminutive"]}]}
+{"lemma": "ciotunia", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "auntie", "labels": ["affectionate"]}], "gender": "f"}
+{"lemma": "creydeński", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "of Creyden (adjective from the place name)"}]}
+{"lemma": "cudactwo", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "oddity, curiosity, freak"}], "gender": "n"}
+{"lemma": "czarnoksięski", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "sorcerous, of black magic"}]}
+{"lemma": "czarnowłosy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "black-haired"}]}
+{"lemma": "czarnulka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "black-haired girl, brunette", "labels": ["colloquial", "affectionate"]}], "gender": "f"}
+{"lemma": "czerwonooki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "red-eyed"}]}
+{"lemma": "czterodzielny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "four-part; quartered (in heraldry)"}]}
+{"lemma": "czworolist", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "four-leaf clover"}], "gender": "m_inan"}
+{"lemma": "czyściutki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "spotless", "labels": ["diminutive"]}]}
+{"lemma": "człekokształtność", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "human shape, human likeness"}], "gender": "f"}
+{"lemma": "córeczka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little daughter", "labels": ["diminutive"]}], "gender": "f"}
+{"lemma": "dekoncentrować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to distract"}], "aspect": "imperfective"}
+{"lemma": "desekracja", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "desecration"}]}
+{"lemma": "diaboł", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "devil", "labels": ["dialectal", "archaic"]}]}
+{"lemma": "diademik", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "small diadem", "labels": ["diminutive"]}]}
+{"lemma": "domokrążny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "itinerant, door-to-door (domokrążny handlarz – pedlar)"}]}
+{"lemma": "dopić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to finish drinking, to drink up"}], "aspect": "perfective"}
+{"lemma": "drobniutki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "tiny", "labels": ["diminutive"]}]}
+{"lemma": "druidka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "druidess, female druid"}], "gender": "f"}
+{"lemma": "dudarz", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "piper, bagpiper", "labels": ["rare"]}], "gender": "m_pers"}
+{"lemma": "dworzyszcze", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "old manor house, manor farmstead (often run-down)", "labels": ["archaic"]}], "gender": "n"}
+{"lemma": "dwusążniowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "two-fathom (about 3.5 m long)"}]}
+{"lemma": "dwuuchy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "two-handled (of a vessel)"}]}
+{"lemma": "dwuzębny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "two-pronged"}]}
+{"lemma": "dzbanek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "jug, pitcher"}], "gender": "m_inan"}
+{"lemma": "dziedziczka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "heiress"}], "gender": "f"}
+{"lemma": "dziesięciometrowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "ten-metre"}]}
+{"lemma": "dziewięcioramienny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "nine-pointed (of a star), nine-armed"}]}
+{"lemma": "dziurka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little hole", "labels": ["diminutive"]}], "gender": "f"}
+{"lemma": "długouch", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "long-ears (jocular name for a donkey or hare)"}], "gender": "m_anim"}
+{"lemma": "dźwięcznie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "resonantly, sonorously"}]}
+{"lemma": "dźwięknąć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to ring, to clink", "labels": ["rare"]}], "aspect": "perfective"}
+{"lemma": "eee", "pos": "interjection", "_source": "claude", "senses": [{"definition_en": "er, um (hesitation)"}]}
+{"lemma": "elfka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "she-elf, female elf"}], "gender": "f"}
+{"lemma": "emetyk", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "emetic"}], "gender": "m_inan"}
+{"lemma": "ewentualność", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "eventuality, possibility"}], "gender": "f"}
+{"lemma": "fantazyjny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "fanciful, elaborate, fancy"}]}
+{"lemma": "faworyta", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(royal) favourite, mistress", "labels": ["literary"]}], "gender": "f"}
+{"lemma": "finta", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "feint"}], "gender": "f"}
+{"lemma": "flakonik", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "small bottle, vial, phial"}], "gender": "m_inan"}
+{"lemma": "fosforyzować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to phosphoresce, to glow"}], "aspect": "imperfective"}
+{"lemma": "fragmencik", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little fragment", "labels": ["diminutive"]}], "gender": "m_inan"}
+{"lemma": "furtianka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(female) gatekeeper (of a convent or temple)"}], "gender": "f"}
+{"lemma": "galeryjka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "small gallery, balcony", "labels": ["diminutive"]}], "gender": "f"}
+{"lemma": "garbusek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little hunchback", "labels": ["diminutive"]}], "gender": "m_pers"}
+{"lemma": "gdakacz", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "cackler, chatterbox", "labels": ["jocular"]}]}
+{"lemma": "gdzieżby", "pos": "interjection", "_source": "claude", "senses": [{"definition_en": "no way!, certainly not!, where would…! (strong denial)"}]}
+{"lemma": "glewia", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "glaive (polearm)", "labels": ["historical"]}], "gender": "f"}
+{"lemma": "gnomowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "gnome's, gnomish"}]}
+{"lemma": "granatowieć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to turn navy blue, to darken (of the sky)"}], "aspect": "imperfective"}
+{"lemma": "grupka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "small group"}], "gender": "f"}
+{"lemma": "hall", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "hall (large room or entrance hall)"}], "gender": "m_inan"}
+{"lemma": "handlarka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(female) trader, dealer"}], "gender": "f"}
+{"lemma": "herbowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "armorial, of a coat of arms"}]}
+{"lemma": "herold", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "herald"}], "gender": "m_pers"}
+{"lemma": "huldra", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "huldra (seductive forest spirit of Scandinavian folklore)", "labels": ["folklore"]}]}
+{"lemma": "idiotycznie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "idiotically"}]}
+{"lemma": "igłokształtny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "needle-shaped"}]}
+{"lemma": "igłowaty", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "needle-like"}]}
+{"lemma": "imionować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to name, to call", "labels": ["archaic"]}]}
+{"lemma": "intarsjować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to inlay (with intarsia, marquetry)"}], "aspect": "imperfective"}
+{"lemma": "jakiż", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "what (a)…!, which? (emphatic)", "labels": ["literary"]}]}
+{"lemma": "jakowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "some kind of, whatever", "labels": ["archaic"]}]}
+{"lemma": "jamka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "small hole, hollow, pit; dimple"}], "gender": "f"}
+{"lemma": "jaskrawić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "jaskrawić się – to glare, to be gaudy, to shine brightly"}], "aspect": "imperfective"}
+{"lemma": "jękliwie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "plaintively, moaningly"}]}
+{"lemma": "kabacik", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "short fitted jacket", "labels": ["archaic"]}], "gender": "m_inan"}
+{"lemma": "kaftanik", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little jacket, short jerkin", "labels": ["diminutive"]}], "gender": "m_inan"}
+{"lemma": "kamyczek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "pebble", "labels": ["diminutive"]}], "gender": "m_inan"}
+{"lemma": "kamyk", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "pebble, small stone"}], "gender": "m_inan"}
+{"lemma": "kapalin", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "kettle hat (medieval helmet)", "labels": ["historical"]}], "gender": "m_inan"}
+{"lemma": "kapelusik", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little hat", "labels": ["diminutive"]}], "gender": "m_inan"}
+{"lemma": "karafa", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "carafe, decanter", "labels": ["archaic"]}]}
+{"lemma": "karogniady", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "dark bay (horse colour)"}]}
+{"lemma": "kasztanka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "chestnut mare"}], "gender": "f"}
+{"lemma": "kasztelański", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "castellan's", "labels": ["historical"]}]}
+{"lemma": "katowski", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "executioner's"}]}
+{"lemma": "kiełż", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "freshwater shrimp, scud (Gammarus)"}], "gender": "m_anim"}
+{"lemma": "komes", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "count, comes (medieval governor or royal official)", "labels": ["historical"]}], "gender": "m_pers"}
+{"lemma": "komnatka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "small chamber, small room", "labels": ["diminutive"]}], "gender": "f"}
+{"lemma": "konfraterstwo", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "confraternity, brotherhood"}]}
+{"lemma": "konopiany", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "hemp, hempen"}]}
+{"lemma": "konterfekt", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "portrait, likeness", "labels": ["archaic"]}], "gender": "m_inan"}
+{"lemma": "kontrzaklęcie", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "counterspell"}]}
+{"lemma": "koszulina", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "shabby shirt"}], "gender": "f"}
+{"lemma": "koziołeczek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little kid (young goat); little somersault", "labels": ["diminutive"]}], "gender": "m_anim"}
+{"lemma": "kołpaczek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little cap", "labels": ["diminutive"]}], "gender": "m_inan"}
+{"lemma": "kończysty", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "pointed", "labels": ["archaic"]}]}
+{"lemma": "koźlorogi", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "goat-horned"}]}
+{"lemma": "krasnoludzki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "dwarven, dwarf's"}]}
+{"lemma": "krecha", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "line, stroke (na krechę – on credit)"}], "gender": "f"}
+{"lemma": "kropelka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "droplet, little drop"}], "gender": "f"}
+{"lemma": "krzywoprzysiężca", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "perjurer"}], "gender": "m_pers"}
+{"lemma": "krętactwo", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "deceit, double-dealing"}], "gender": "n"}
+{"lemma": "księstewko", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "petty duchy, little principality", "labels": ["diminutive", "ironic"]}], "gender": "n"}
+{"lemma": "kubraczek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little jacket, jerkin", "labels": ["diminutive"]}], "gender": "m_inan"}
+{"lemma": "kupczyna", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "poor merchant", "labels": ["pejorative"]}], "gender": "m_pers"}
+{"lemma": "kusztykać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to hobble, to limp", "labels": ["regional"]}], "aspect": "imperfective"}
+{"lemma": "listeczek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little leaf", "labels": ["diminutive"]}], "gender": "m_inan"}
+{"lemma": "loszek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "small cellar", "labels": ["diminutive"]}], "gender": "m_inan"}
+{"lemma": "ludojadka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "man-eater (female)"}]}
+{"lemma": "luteńka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little lute", "labels": ["diminutive"]}], "gender": "f"}
+{"lemma": "lutnista", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "lutenist, lute player"}], "gender": "m_pers"}
+{"lemma": "magiczka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(female) mage, sorceress"}], "gender": "f"}
+{"lemma": "mantikora", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "manticore"}], "gender": "f"}
+{"lemma": "marid", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "marid (powerful water jinn of Arabian folklore)", "labels": ["folklore"]}]}
+{"lemma": "mawiać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to be in the habit of saying, to (often) say"}], "aspect": "imperfective"}
+{"lemma": "metalicznie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "metallically"}]}
+{"lemma": "metamorfować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to metamorphose, to change shape"}]}
+{"lemma": "mieniać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to call, to name", "labels": ["archaic"]}, {"definition_en": "mieniać się – to call oneself", "labels": ["archaic"]}], "aspect": "imperfective"}
+{"lemma": "milutki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "sweet, cute", "labels": ["diminutive"]}]}
+{"lemma": "miotłowaty", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "broom-like, bushy (of a beard)"}]}
+{"lemma": "misiurka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "mail coif (helmet with a mail hood)", "labels": ["historical"]}], "gender": "f"}
+{"lemma": "mięciutki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "very soft", "labels": ["diminutive"]}]}
+{"lemma": "mlekosys", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "milksop", "labels": ["archaic"]}]}
+{"lemma": "monologować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to monologue"}], "aspect": "imperfective"}
+{"lemma": "mospan", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "sir (form of address, from \"mój pan\")", "labels": ["archaic"]}], "gender": "m_pers"}
+{"lemma": "murek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "low wall, little wall"}], "gender": "m_inan"}
+{"lemma": "mutantka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(female) mutant"}], "gender": "f"}
+{"lemma": "mętnoszary", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "murky grey"}]}
+{"lemma": "młodziutki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "very young", "labels": ["diminutive"]}]}
+{"lemma": "młynkować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to twirl (a sword or staff) around"}], "aspect": "imperfective"}
+{"lemma": "nabiegać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "nabiegać się – to run around a lot, to tire oneself out running"}], "aspect": "biaspectual"}
+{"lemma": "naczerpać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to scoop up, to draw (water)"}], "aspect": "perfective"}
+{"lemma": "nadbiec", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to come running up"}], "aspect": "perfective"}
+{"lemma": "nadbiegać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to come running (up)"}], "aspect": "imperfective"}
+{"lemma": "nadgryzać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to bite into, to nibble"}], "aspect": "imperfective"}
+{"lemma": "nadgryźć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to bite into, to take a bite of"}], "aspect": "perfective"}
+{"lemma": "nadjeziorny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "lakeside"}]}
+{"lemma": "nagrobny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "grave, tomb (kamień nagrobny – headstone)"}]}
+{"lemma": "nakarbować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to notch"}], "aspect": "perfective"}
+{"lemma": "namnożyć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to breed (in large numbers)"}, {"definition_en": "namnożyć się – to multiply, to appear in great numbers"}], "aspect": "perfective"}
+{"lemma": "napaskudzić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to make a mess, to foul", "labels": ["colloquial"]}], "aspect": "perfective"}
+{"lemma": "napluć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to spit (on, into)"}], "aspect": "perfective"}
+{"lemma": "napuchły", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "swollen"}]}
+{"lemma": "narozrabiać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to cause trouble, to make a mess of things", "labels": ["colloquial"]}], "aspect": "perfective"}
+{"lemma": "nasionko", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little seed", "labels": ["diminutive"]}], "gender": "n"}
+{"lemma": "nastraszyć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to frighten, to scare"}], "aspect": "perfective"}
+{"lemma": "nauczycielka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(female) teacher"}], "gender": "f"}
+{"lemma": "nazewniczy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "naming, onomastic"}]}
+{"lemma": "nałokcica", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "elbow guard (piece of armour)", "labels": ["historical"]}]}
+{"lemma": "nałowić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to catch (a lot of)"}], "aspect": "perfective"}
+{"lemma": "nażerać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "nażerać się – to gorge oneself, to stuff oneself", "labels": ["colloquial"]}], "aspect": "imperfective"}
+{"lemma": "nica", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "only in: na nice – inside out (wywrócić na nice – to turn inside out)"}], "gender": "f"}
+{"lemma": "nicień", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "nematode, roundworm"}], "gender": "m_anim"}
+{"lemma": "niecnie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "wickedly, villainously"}]}
+{"lemma": "nieczęsto", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "not often, seldom"}]}
+{"lemma": "niedogodność", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "inconvenience"}], "gender": "f"}
+{"lemma": "niedyskretny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "indiscreet"}]}
+{"lemma": "nieelegancko", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "inelegantly; rudely"}]}
+{"lemma": "niefrasobliwie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "carelessly, nonchalantly"}]}
+{"lemma": "niefunkcjonalny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "impractical, non-functional"}]}
+{"lemma": "niegrzecznie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "rudely"}]}
+{"lemma": "nieledwie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "almost, nearly, all but", "labels": ["literary"]}]}
+{"lemma": "nienaruszalność", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "inviolability"}], "gender": "f"}
+{"lemma": "niepamiętny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "immemorial (od niepamiętnych czasów – since time immemorial)"}]}
+{"lemma": "niepozornie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "inconspicuously"}]}
+{"lemma": "nieprzyzwoicie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "indecently"}]}
+{"lemma": "nierozkwitły", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "unopened, not yet in bloom"}]}
+{"lemma": "niestary", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "not old, youngish"}]}
+{"lemma": "nietopyrz", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "bat (the animal)", "labels": ["archaic", "rare"]}], "gender": "m_anim"}
+{"lemma": "nieładnie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "not nicely (to nieładnie – that's not nice)"}]}
+{"lemma": "novigradzki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "of Novigrad (adjective from the place name)"}]}
+{"lemma": "nożowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "knife"}]}
+{"lemma": "nynie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "now (od nynie – from now on)", "labels": ["archaic"]}]}
+{"lemma": "objuczyć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to load (a pack animal), to burden"}], "aspect": "perfective"}
+{"lemma": "oblazły", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "shabby, threadbare, mangy"}]}
+{"lemma": "obrosły", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "overgrown"}]}
+{"lemma": "obrugać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to tell off, to scold", "labels": ["colloquial"]}], "aspect": "perfective"}
+{"lemma": "obwiesić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to hang (with), to festoon"}], "aspect": "perfective"}
+{"lemma": "obwieszać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to hang (with), to festoon"}], "aspect": "imperfective"}
+{"lemma": "obłoczek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little cloud, puff (of smoke, steam)"}], "gender": "m_inan"}
+{"lemma": "ochnąć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to gasp, to say \"oh\""}]}
+{"lemma": "ochyba", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "only in: bez ochyby – without fail, unfailingly", "labels": ["archaic"]}], "gender": "f"}
+{"lemma": "ociekać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to drip (with)"}], "aspect": "imperfective"}
+{"lemma": "odchędożyć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to clean up, to tidy", "labels": ["archaic"]}]}
+{"lemma": "odgarniać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to brush away, to push aside"}], "aspect": "imperfective"}
+{"lemma": "odgarnąć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to brush aside, to sweep away (hair, snow)"}], "aspect": "perfective"}
+{"lemma": "odjezdne", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "only in: na odjezdnym – on leaving, as one was departing"}], "gender": "n"}
+{"lemma": "odkrzyknąć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to shout back"}], "aspect": "perfective"}
+{"lemma": "odmotać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to unwind"}], "aspect": "perfective"}
+{"lemma": "odnośnie", "pos": "preposition", "_source": "claude", "senses": [{"definition_en": "regarding, with regard to (odnośnie do + gen.)"}]}
+{"lemma": "odrapywać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to scrape off, to scratch off"}], "aspect": "imperfective"}
+{"lemma": "odszepnąć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to whisper back"}], "aspect": "perfective"}
+{"lemma": "odtroczyć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to unstrap (from a saddle)", "labels": ["archaic"]}], "aspect": "perfective"}
+{"lemma": "odturlać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to roll away"}, {"definition_en": "odturlać się – to roll aside"}]}
+{"lemma": "odwinąć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to unwrap, to unwind; to fold back"}], "aspect": "perfective"}
+{"lemma": "odwrzasnąć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to yell back"}], "aspect": "perfective"}
+{"lemma": "ogniwko", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little link (of a chain)", "labels": ["diminutive"]}], "gender": "n"}
+{"lemma": "ogryzać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to gnaw, to nibble (at)"}], "aspect": "imperfective"}
+{"lemma": "ogryźć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to gnaw (clean)"}], "aspect": "perfective"}
+{"lemma": "okruszek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "crumb"}], "gender": "m_inan"}
+{"lemma": "okruszynka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "crumb, tiny bit", "labels": ["diminutive"]}], "gender": "f"}
+{"lemma": "olchowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "alder"}]}
+{"lemma": "opalizować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to opalesce, to shimmer"}], "aspect": "imperfective"}
+{"lemma": "oparszywieć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to become mangy, to get scabby"}], "aspect": "perfective"}
+{"lemma": "opazurzony", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "clawed, with claws"}]}
+{"lemma": "opieczętować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to seal (with a seal)"}], "aspect": "perfective"}
+{"lemma": "opiekunka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(female) guardian, carer, nanny"}], "gender": "f"}
+{"lemma": "oprawny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "bound (of a book); set, mounted (in a frame)"}]}
+{"lemma": "opętańczy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "frenzied, demonic, possessed"}]}
+{"lemma": "opłazować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to beat with the flat of a sword"}]}
+{"lemma": "osinowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "aspen (osinowy kołek – aspen stake)"}]}
+{"lemma": "osiołek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little donkey", "labels": ["diminutive"]}], "gender": "m_anim"}
+{"lemma": "oszczypać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to pluck (feathers)"}], "aspect": "perfective"}
+{"lemma": "owamten", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "that (very), the aforementioned", "labels": ["archaic", "jocular"]}]}
+{"lemma": "oślinić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to slobber on"}], "aspect": "perfective"}
+{"lemma": "palik", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "stake, post"}], "gender": "m_inan"}
+{"lemma": "patyczek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little stick, twig", "labels": ["diminutive"]}], "gender": "m_anim"}
+{"lemma": "pałacyk", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "small palace, mansion", "labels": ["diminutive"]}], "gender": "m_inan"}
+{"lemma": "percepcyjny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "perceptual"}]}
+{"lemma": "perlisty", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "pearly (perlisty śmiech – rippling laughter)"}]}
+{"lemma": "pełniutki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "full to the brim", "labels": ["diminutive"]}]}
+{"lemma": "piętnastka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(the number) fifteen"}, {"definition_en": "something numbered 15; a group of fifteen"}], "gender": "f"}
+{"lemma": "piżmowiec", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "musk deer"}], "gender": "m_anim"}
+{"lemma": "pobaraszkować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to frolic, to romp"}], "aspect": "perfective"}
+{"lemma": "pobekiwać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to bleat (now and then)"}], "aspect": "imperfective"}
+{"lemma": "pobrązowiały", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "browned, turned brown"}]}
+{"lemma": "pobłądzić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to go astray, to err"}], "aspect": "perfective"}
+{"lemma": "pochlastać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to slash, to hack (up)"}], "aspect": "perfective"}
+{"lemma": "pochmurnik", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "cloud spirit that brings bad weather (Slavic folklore; cf. płanetnik)", "labels": ["folklore"]}]}
+{"lemma": "pochrząkać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to grunt, to clear one's throat (a few times)"}]}
+{"lemma": "pociemniały", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "darkened"}]}
+{"lemma": "pociągły", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "oval, elongated (of a face)"}]}
+{"lemma": "poczerwieniały", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "reddened, flushed"}]}
+{"lemma": "podgarnąć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to rake up, to gather up"}], "aspect": "perfective"}
+{"lemma": "podgryzać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to gnaw at, to nibble"}], "aspect": "imperfective"}
+{"lemma": "podkrążony", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "(of eyes) with dark circles, ringed"}]}
+{"lemma": "podniszczyć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to wear out, to damage slightly"}], "aspect": "perfective"}
+{"lemma": "podochocony", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "merry, tipsy; emboldened"}]}
+{"lemma": "podreptać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to trot along, to toddle (off)"}], "aspect": "perfective"}
+{"lemma": "podwórzec", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "courtyard (of a castle)", "labels": ["literary"]}], "gender": "m_inan"}
+{"lemma": "podziurawić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to riddle with holes, to perforate"}], "aspect": "perfective"}
+{"lemma": "podświetlić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to light up (from behind or below), to illuminate"}], "aspect": "perfective"}
+{"lemma": "pogwizdywać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to whistle softly, to whistle now and then"}], "aspect": "imperfective"}
+{"lemma": "pogłupieć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to go stupid, to lose one's mind"}], "aspect": "perfective"}
+{"lemma": "poklepać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to pat, to tap"}], "aspect": "perfective"}
+{"lemma": "pokuśtykać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to hobble off", "labels": ["colloquial"]}], "aspect": "perfective"}
+{"lemma": "polanka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "small clearing, glade"}], "gender": "f"}
+{"lemma": "pomaszerować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to march (off)"}], "aspect": "perfective"}
+{"lemma": "pomilczeć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to be silent for a while"}], "aspect": "perfective"}
+{"lemma": "pomruczeć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to murmur, to grumble (for a while)"}], "aspect": "perfective"}
+{"lemma": "pomyszkować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to poke around, to snoop"}], "aspect": "perfective"}
+{"lemma": "poobserwować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to observe (for a while)"}], "aspect": "perfective"}
+{"lemma": "poopadać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to fall off (one after another)"}], "aspect": "perfective"}
+{"lemma": "popielatoszary", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "ash-grey"}]}
+{"lemma": "popluć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to spit (around)"}], "aspect": "perfective"}
+{"lemma": "poprychać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to snort (a little)"}]}
+{"lemma": "popuszczać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to loosen, to let out; to slacken"}], "aspect": "biaspectual"}
+{"lemma": "popuścić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to loosen, to let out; to give way, to relent"}], "aspect": "perfective"}
+{"lemma": "porznąć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to cut up; to hack down (people)"}], "aspect": "perfective"}
+{"lemma": "posiedlić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "posiedlić się – to settle (in a place)", "labels": ["archaic"]}]}
+{"lemma": "poskarżyć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "poskarżyć się – to complain (about); to tell on someone"}], "aspect": "perfective"}
+{"lemma": "poskręcać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to twist, to curl (several things)"}], "aspect": "perfective"}
+{"lemma": "postrzykać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to squirt (e.g. spit through one's teeth)"}]}
+{"lemma": "postukiwać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to tap (repeatedly)"}], "aspect": "imperfective"}
+{"lemma": "poszarpać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to tear, to rip; to tug"}], "aspect": "perfective"}
+{"lemma": "poszczuć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to set (dogs) on someone"}], "aspect": "perfective"}
+{"lemma": "poszeptać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to whisper a little", "labels": ["rare"]}], "aspect": "perfective"}
+{"lemma": "poszorować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to scrub; (colloquial) to rush off"}], "aspect": "perfective"}
+{"lemma": "poszperać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to rummage, to poke around"}], "aspect": "perfective"}
+{"lemma": "poszybować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to soar, to glide"}], "aspect": "perfective"}
+{"lemma": "potargować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to haggle, to bargain a little"}], "aspect": "perfective"}
+{"lemma": "potruchtać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to jog off, to trot off"}], "aspect": "perfective"}
+{"lemma": "potrzaskiwać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to crackle (now and then)"}], "aspect": "imperfective"}
+{"lemma": "potupać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to stamp (one's feet) a little"}], "aspect": "perfective"}
+{"lemma": "potępieńczy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "damned, hellish (potępieńcze wycie – unearthly howling)"}]}
+{"lemma": "powiercić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to drill a little"}, {"definition_en": "powiercić się – to fidget"}], "aspect": "perfective"}
+{"lemma": "powiernica", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "confidante"}], "gender": "f"}
+{"lemma": "powstydzić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "powstydzić się – to be ashamed (of)"}], "aspect": "perfective"}
+{"lemma": "pozieleniały", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "turned green"}]}
+{"lemma": "pozrywać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to tear off (many); to pick (fruit, flowers)"}], "aspect": "perfective"}
+{"lemma": "pozwierzać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "pozwierzać się – to confide (a little)"}], "aspect": "perfective"}
+{"lemma": "połapać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to catch (several)"}, {"definition_en": "połapać się – to figure out, to catch on"}], "aspect": "perfective"}
+{"lemma": "pościągać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to pull off, to take down (several things)"}], "aspect": "perfective"}
+{"lemma": "prask", "pos": "interjection", "_source": "claude", "senses": [{"definition_en": "crack!, smack! (sound)"}]}
+{"lemma": "primula", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "primrose (plant)"}], "gender": "f"}
+{"lemma": "przeciągły", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "long-drawn-out, prolonged (of a sound or look)"}]}
+{"lemma": "przedludzki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "pre-human"}]}
+{"lemma": "przegniły", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "rotten, rotted through"}]}
+{"lemma": "przegródka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "compartment"}], "gender": "f"}
+{"lemma": "przekomiczny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "hilarious"}]}
+{"lemma": "przekrwiony", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "bloodshot"}]}
+{"lemma": "przekwitły", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "faded, past its bloom"}]}
+{"lemma": "przerdzewiały", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "rusted through"}]}
+{"lemma": "przeskok", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "jump, leap (z przeskokiem – skipping a generation)"}], "gender": "m_inan"}
+{"lemma": "przetrząsać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to search, to ransack"}], "aspect": "imperfective"}
+{"lemma": "przetrącać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to break (a bone), to snap (przetrącić kark – to break someone's neck)"}], "aspect": "imperfective"}
+{"lemma": "przewiesić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to hang over, to sling (over one's shoulder)"}], "aspect": "perfective"}
+{"lemma": "przybrudzić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to soil slightly"}], "aspect": "perfective"}
+{"lemma": "przybój", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "surf, breakers"}], "gender": "m_inan"}
+{"lemma": "przydeptywać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to step on, to tread on"}], "aspect": "imperfective"}
+{"lemma": "przyfrunąć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to fly in, to come flying"}], "aspect": "perfective"}
+{"lemma": "przygarbić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to hunch (przygarbiony – stooped)"}], "aspect": "perfective"}
+{"lemma": "przygarść", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "handful", "labels": ["archaic"]}], "gender": "f"}
+{"lemma": "przygnać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to drive (here), to bring in a hurry"}], "aspect": "perfective"}
+{"lemma": "przygłupek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "halfwit, dimwit", "labels": ["colloquial"]}], "gender": "m_pers"}
+{"lemma": "przyklęk", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "kneeling position (w przyklęku – on one knee)"}], "gender": "m_inan"}
+{"lemma": "przyklękać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to kneel down (briefly), to genuflect"}], "aspect": "imperfective"}
+{"lemma": "przykrępować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to tie up, to strap"}], "aspect": "perfective"}
+{"lemma": "przymurować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to wall in, to brick up; (figurative) to root to the spot"}], "aspect": "perfective"}
+{"lemma": "przyodziewa", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "clothing, attire", "labels": ["dialectal"]}], "gender": "f"}
+{"lemma": "przytroczyć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to strap (to a saddle), to tie on"}], "aspect": "perfective"}
+{"lemma": "przytłamsić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to stifle, to suppress, to crush"}], "aspect": "perfective"}
+{"lemma": "przyśpiewka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "ditty, (folk) song"}], "gender": "f"}
+{"lemma": "przyświecać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to shine (on); to guide (of an aim)"}], "aspect": "imperfective"}
+{"lemma": "prążkowany", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "striped, ribbed"}]}
+{"lemma": "pręgowany", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "striped"}]}
+{"lemma": "pręgowaty", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "striped, streaked"}]}
+{"lemma": "ptaszysko", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "big (ugly) bird"}], "gender": "n"}
+{"lemma": "pularda", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "poularde, fattened hen"}], "gender": "f"}
+{"lemma": "punkcik", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little dot, speck", "labels": ["diminutive"]}], "gender": "m_inan"}
+{"lemma": "półelf", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "half-elf"}]}
+{"lemma": "półpancerz", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "half-armour, cuirass"}], "gender": "m_inan"}
+{"lemma": "pędzlasty", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "tufted, brush-like"}]}
+{"lemma": "płanetnik", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "cloud spirit that controls the weather (Slavic folklore)", "labels": ["folklore"]}], "gender": "m_pers"}
+{"lemma": "płomiennooki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "flame-eyed"}]}
+{"lemma": "płoworudy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "tawny red"}]}
+{"lemma": "raczek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little crayfish", "labels": ["diminutive"]}], "gender": "m_anim"}
+{"lemma": "rivski", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "of Rivia (adjective from the place name)"}]}
+{"lemma": "robaczek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little worm, bug", "labels": ["diminutive"]}], "gender": "m_anim"}
+{"lemma": "rozburzyć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to tousle, to ruffle"}], "aspect": "perfective"}
+{"lemma": "rozdeptać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to trample, to crush underfoot"}], "aspect": "perfective"}
+{"lemma": "rozdziobać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to peck apart"}], "aspect": "perfective"}
+{"lemma": "rozjarzyć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to make glow"}, {"definition_en": "rozjarzyć się – to light up, to start to glow"}], "aspect": "perfective"}
+{"lemma": "rozkaszleć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "rozkaszleć się – to have a coughing fit"}], "aspect": "perfective"}
+{"lemma": "rozkwakany", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "quacking noisily"}]}
+{"lemma": "rozlatany", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "scatterbrained, flighty; dishevelled"}]}
+{"lemma": "rozpieprzyć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to smash up, to wreck", "labels": ["vulgar"]}], "aspect": "perfective"}
+{"lemma": "rozstajny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "of a crossroads (rozstajne drogi – crossroads)"}]}
+{"lemma": "rozsznurować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to unlace"}], "aspect": "perfective"}
+{"lemma": "roztrącać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to push aside, to jostle"}], "aspect": "imperfective"}
+{"lemma": "rozwrzeszczeć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "rozwrzeszczeć się – to start screaming"}], "aspect": "perfective"}
+{"lemma": "rozwłóczyć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to drag around, to scatter about"}], "aspect": "biaspectual"}
+{"lemma": "ryjek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(little) snout", "labels": ["diminutive"]}], "gender": "m_inan"}
+{"lemma": "rzemyk", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "thong, leather strap"}], "gender": "m_inan"}
+{"lemma": "rówieśniczka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(female) peer, girl of the same age"}], "gender": "f"}
+{"lemma": "sakieweczka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little purse", "labels": ["diminutive"]}], "gender": "f"}
+{"lemma": "samiuteńki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "all alone, quite alone", "labels": ["diminutive"]}]}
+{"lemma": "samouwielbienie", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "self-adoration, narcissism"}], "gender": "n"}
+{"lemma": "schwał", "pos": "phrase", "_source": "claude", "senses": [{"definition_en": "na schwał – fine, strapping, first-rate (chłop na schwał – a strapping fellow)"}]}
+{"lemma": "segmentować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to segment"}], "aspect": "imperfective"}
+{"lemma": "sekcjonować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to dissect, to perform an autopsy on"}], "aspect": "imperfective"}
+{"lemma": "setnik", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "centurion, commander of a hundred", "labels": ["historical"]}], "gender": "m_pers"}
+{"lemma": "sinoróżowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "bluish pink"}]}
+{"lemma": "siwiuteńki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "completely grey", "labels": ["diminutive"]}]}
+{"lemma": "skamieniały", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "petrified, turned to stone"}]}
+{"lemma": "skomenderować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to command, to give the order", "labels": ["colloquial"]}], "aspect": "perfective"}
+{"lemma": "skowytać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to whine, to yelp"}], "aspect": "imperfective"}
+{"lemma": "skrofuły", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "scrofula"}], "gender": "pl"}
+{"lemma": "skrzesać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to strike (a spark, fire)"}], "aspect": "perfective"}
+{"lemma": "skrzyknąć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to call together, to rally (people)"}], "aspect": "perfective"}
+{"lemma": "skrzyneczka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little box, casket", "labels": ["diminutive"]}], "gender": "f"}
+{"lemma": "skrzypnąć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to creak"}], "aspect": "perfective"}
+{"lemma": "smarkula", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "snotty little girl, brat", "labels": ["colloquial"]}], "gender": "f"}
+{"lemma": "solennie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "solemnly"}]}
+{"lemma": "sowicie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "generously, lavishly (sowicie zapłacić – to pay handsomely)"}]}
+{"lemma": "sparować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to parry"}], "aspect": "perfective"}
+{"lemma": "spikować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to dive (of a bird or plane)"}], "aspect": "perfective"}
+{"lemma": "spotniały", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "sweaty"}]}
+{"lemma": "spyża", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "provisions, food", "labels": ["archaic"]}], "gender": "f"}
+{"lemma": "spęczniały", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "swollen"}]}
+{"lemma": "srebrnobłękitny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "silvery blue"}]}
+{"lemma": "stołb", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "tower, keep (tower dwelling)", "labels": ["archaic"]}], "gender": "m_inan"}
+{"lemma": "strużka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "trickle, thin stream"}], "gender": "f"}
+{"lemma": "stryszek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little attic, loft", "labels": ["diminutive"]}], "gender": "m_inan"}
+{"lemma": "strączeczek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little pod", "labels": ["diminutive"]}]}
+{"lemma": "sucharek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "rusk, cracker"}], "gender": "m_anim"}
+{"lemma": "sukienczyna", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "shabby little dress"}], "gender": "f"}
+{"lemma": "sukieneczka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little dress", "labels": ["diminutive"]}], "gender": "f"}
+{"lemma": "sumi", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "catfish's, catfish (sumi syn – jocular curse, \"son of a catfish\")"}]}
+{"lemma": "supozycja", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "supposition"}], "gender": "f"}
+{"lemma": "szarm", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "charm"}], "gender": "m_inan"}
+{"lemma": "szczuplutki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "slim, slender", "labels": ["diminutive"]}]}
+{"lemma": "szczurołap", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "rat-catcher"}], "gender": "m_pers"}
+{"lemma": "szewstwo", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "shoemaking, cobbling"}], "gender": "n"}
+{"lemma": "szmaragdowozielony", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "emerald green"}]}
+{"lemma": "szmelcować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to enamel", "labels": ["archaic"]}], "aspect": "imperfective"}
+{"lemma": "szpetnie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "hideously"}]}
+{"lemma": "sztylecik", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little dagger", "labels": ["diminutive"]}], "gender": "m_inan"}
+{"lemma": "szumnie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "grandly, pompously, with great fanfare"}]}
+{"lemma": "słabiutki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "very weak, feeble", "labels": ["diminutive"]}]}
+{"lemma": "słychiwać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to hear (often, habitually)", "labels": ["archaic"]}], "aspect": "imperfective"}
+{"lemma": "słóweczko", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little word", "labels": ["diminutive"]}], "gender": "n"}
+{"lemma": "tamtejszy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "local (to that place), from there"}]}
+{"lemma": "tamój", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "there", "labels": ["dialectal"]}]}
+{"lemma": "tatunio", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "daddy, dad", "labels": ["affectionate"]}], "gender": "m_pers"}
+{"lemma": "tatuniowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "daddy's, of one's father"}]}
+{"lemma": "tatuń", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "daddy", "labels": ["colloquial"]}], "gender": "m_pers"}
+{"lemma": "taurus", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "aurochs (Latin name)"}], "gender": "m_anim"}
+{"lemma": "temerski", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "Temerian, of Temeria (adjective from the place name)"}]}
+{"lemma": "tomisko", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "big old tome"}], "gender": "n"}
+{"lemma": "tridamski", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "of Tridam (adjective from the place name)"}]}
+{"lemma": "troczyć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to strap (to a saddle)", "labels": ["archaic"]}], "aspect": "imperfective"}
+{"lemma": "troszku", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "a little (po troszku – little by little)", "labels": ["regional"]}]}
+{"lemma": "tryumfalnie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "triumphantly"}]}
+{"lemma": "trzykrotnie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "three times, thrice"}]}
+{"lemma": "trzymetrowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "three-metre"}]}
+{"lemma": "trzystopniowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "three-step, three-stage"}]}
+{"lemma": "trójpolówka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "three-field system (crop rotation)"}], "gender": "f"}
+{"lemma": "twarzyczka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little face", "labels": ["diminutive"]}], "gender": "f"}
+{"lemma": "tłumek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "small crowd", "labels": ["diminutive"]}], "gender": "m_inan"}
+{"lemma": "udeptać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to trample down, to tread down"}], "aspect": "perfective"}
+{"lemma": "ufryzować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to curl, to style (hair)"}], "aspect": "perfective"}
+{"lemma": "uhodować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to grow, to raise (crops)", "labels": ["dialectal"]}]}
+{"lemma": "ujechać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to ride (some distance)"}], "aspect": "perfective"}
+{"lemma": "ukos", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "only in: z ukosa – askance, sideways (spojrzeć z ukosa – to look askance)"}], "gender": "m_inan"}
+{"lemma": "ukrzywdzić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to wrong, to harm", "labels": ["archaic"]}], "aspect": "perfective"}
+{"lemma": "ulitować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "ulitować się – to take pity (on)"}], "aspect": "perfective"}
+{"lemma": "upierścieniony", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "beringed, wearing rings"}]}
+{"lemma": "usadzić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to seat, to sit (someone) down"}], "aspect": "perfective"}
+{"lemma": "usiać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to sow (usiany – strewn, dotted with)"}], "aspect": "perfective"}
+{"lemma": "usmarkać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to cover with snot (usmarkany – snotty)"}], "aspect": "perfective"}
+{"lemma": "ustanek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "only in: bez ustanku – incessantly, non-stop"}], "gender": "m_inan"}
+{"lemma": "usteczka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little lips, little mouth", "labels": ["diminutive"]}], "gender": "pl"}
+{"lemma": "utopiec", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "drowner, water demon (spirit of a drowned person)", "labels": ["folklore"]}], "gender": "m_pers"}
+{"lemma": "utrafić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to hit (the target); to hit on, to guess right"}], "aspect": "perfective"}
+{"lemma": "uwiesić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to hang (from)"}, {"definition_en": "uwiesić się – to hang on to, to cling to"}], "aspect": "perfective"}
+{"lemma": "uzdrowicielka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(female) healer"}], "gender": "f"}
+{"lemma": "ułowić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to catch"}], "aspect": "perfective"}
+{"lemma": "volapuk", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "gibberish, made-up jargon (from Volapük, an artificial language)"}]}
+{"lemma": "wachlarzyk", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little fan", "labels": ["diminutive"]}], "gender": "m_inan"}
+{"lemma": "wams", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "doublet (close-fitting jacket)", "labels": ["archaic"]}], "gender": "m_inan"}
+{"lemma": "wawrzynowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "laurel"}]}
+{"lemma": "wdzięcznie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "gracefully, charmingly; gratefully"}]}
+{"lemma": "wiedźmi", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "witch's, witchy"}]}
+{"lemma": "wiedźmiński", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "witcher's, witcher (relating to a witcher)"}]}
+{"lemma": "wielmoża", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "magnate, grandee, lord", "labels": ["dated"]}], "gender": "m_pers"}
+{"lemma": "wielobarwnie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "colourfully"}]}
+{"lemma": "wielowiosłowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "many-oared"}]}
+{"lemma": "wieszczka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "prophetess, seer"}], "gender": "f"}
+{"lemma": "wiwisekcjonować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to vivisect"}]}
+{"lemma": "wizgnąć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to squeal, to shriek"}]}
+{"lemma": "wkroić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to cut into"}, {"definition_en": "wkroić się w czyjeś łaski – to worm one's way into someone's favour"}], "aspect": "perfective"}
+{"lemma": "wlepiać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to fix (one's eyes on), to stare at; to stick on"}], "aspect": "imperfective"}
+{"lemma": "wlepić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to fix (one's eyes on); to stick on"}], "aspect": "perfective"}
+{"lemma": "wojacki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "soldierly, soldier's", "labels": ["archaic"]}]}
+{"lemma": "wonczas", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "then, at that time", "labels": ["archaic"]}]}
+{"lemma": "wpić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to sink in (teeth, claws, nails)"}, {"definition_en": "wpić się – to dig into, to cling to; to stare fixedly at (oczami)"}], "aspect": "perfective"}
+{"lemma": "wprawnie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "skilfully, deftly"}]}
+{"lemma": "wrzaskliwy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "shrill, screechy, loud"}]}
+{"lemma": "wrzynać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "wrzynać się – to cut into, to dig into"}], "aspect": "imperfective"}
+{"lemma": "wróżbitka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(female) fortune-teller"}], "gender": "f"}
+{"lemma": "wszelakoż", "pos": "particle", "_source": "claude", "senses": [{"definition_en": "however, nevertheless", "labels": ["archaic"]}]}
+{"lemma": "wtulić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to snuggle, to nestle"}], "aspect": "perfective"}
+{"lemma": "wybrzdękiwać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to strum (tunelessly)"}]}
+{"lemma": "wybłądzić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to find one's way out (of a maze)", "labels": ["archaic"]}], "aspect": "perfective"}
+{"lemma": "wycedzić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to say through clenched teeth, to drawl out (words)"}], "aspect": "perfective"}
+{"lemma": "wychrypieć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to croak out, to rasp out"}], "aspect": "perfective"}
+{"lemma": "wychędożyć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to clean out, to tidy up (archaic)"}, {"definition_en": "(vulgar) to screw, to fuck"}], "aspect": "perfective"}
+{"lemma": "wydrapać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to scratch out"}], "aspect": "perfective"}
+{"lemma": "wydyszeć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to pant out, to gasp out (words)", "labels": ["archaic"]}], "aspect": "perfective"}
+{"lemma": "wyglądnąć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to look out (of)", "labels": ["regional"]}], "aspect": "perfective"}
+{"lemma": "wygramolić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "wygramolić się – to clamber out"}], "aspect": "perfective"}
+{"lemma": "wygrażać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to shake one's fist (at), to threaten"}], "aspect": "imperfective"}
+{"lemma": "wygódka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "privy, outhouse"}], "gender": "f"}
+{"lemma": "wyhamować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to brake, to slow down"}], "aspect": "perfective"}
+{"lemma": "wyimaginować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to imagine, to make up (wyimaginowany – imaginary)"}], "aspect": "perfective"}
+{"lemma": "wykwiczeć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to squeal out"}]}
+{"lemma": "wymruczeć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to murmur, to mutter (out)"}], "aspect": "perfective"}
+{"lemma": "wypraktykowany", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "practised, experienced"}]}
+{"lemma": "wypruć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to rip out (wypruć flaki – to rip someone's guts out)"}], "aspect": "perfective"}
+{"lemma": "wyprysnąć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to spurt out, to shoot out"}], "aspect": "perfective"}
+{"lemma": "wypączkować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to bud, to sprout"}], "aspect": "perfective"}
+{"lemma": "wypłakiwać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to cry out (wypłakiwać oczy – to cry one's eyes out)"}], "aspect": "imperfective"}
+{"lemma": "wyrachowanie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "calculatingly, deliberately"}]}
+{"lemma": "wyrachowanie", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "calculation, calculating nature"}], "gender": "n"}
+{"lemma": "wystrzelać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to shoot (one after another), to shoot down; to use up (ammunition)"}], "aspect": "biaspectual"}
+{"lemma": "wyszczuć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to drive out (with dogs), to hound out"}], "aspect": "perfective"}
+{"lemma": "wytargować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to haggle out, to obtain by bargaining"}], "aspect": "perfective"}
+{"lemma": "wytarzać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "wytarzać się – to roll about (in mud, dust)"}], "aspect": "perfective"}
+{"lemma": "wytrasować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to lay out, to mark out (a route)"}], "aspect": "perfective"}
+{"lemma": "wytrawić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to etch"}], "aspect": "perfective"}
+{"lemma": "wytrzasnąć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to come up with, to dig up (out of nowhere)", "labels": ["colloquial"]}], "aspect": "perfective"}
+{"lemma": "wyvern", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "wyvern (two-legged dragon)"}]}
+{"lemma": "wywałaszyć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to geld, to castrate"}]}
+{"lemma": "wywrzeszczeć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to scream out, to yell out"}], "aspect": "perfective"}
+{"lemma": "wyługować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to leach (out)"}], "aspect": "perfective"}
+{"lemma": "wyłupiastooki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "goggle-eyed, pop-eyed"}]}
+{"lemma": "wyśliznąć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "wyśliznąć się – to slip out"}], "aspect": "perfective"}
+{"lemma": "wyśpiewywać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to sing out, to belt out"}], "aspect": "imperfective"}
+{"lemma": "wśliznąć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "wśliznąć się – to slip in, to sneak in"}], "aspect": "perfective"}
+{"lemma": "zaburczeć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to rumble, to grumble"}], "aspect": "perfective"}
+{"lemma": "zabutelkować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to bottle"}], "aspect": "perfective"}
+{"lemma": "zachlipać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to snivel, to whimper"}], "aspect": "perfective"}
+{"lemma": "zachrząkać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to grunt; to clear one's throat"}]}
+{"lemma": "zadecydować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to decide"}], "aspect": "perfective"}
+{"lemma": "zadrgać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to quiver, to twitch, to tremble"}], "aspect": "perfective"}
+{"lemma": "zadrobić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to take quick little steps, to mince"}], "aspect": "perfective"}
+{"lemma": "zadźwięczeć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to ring out, to sound"}], "aspect": "perfective"}
+{"lemma": "zafalować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to wave, to ripple, to heave"}], "aspect": "perfective"}
+{"lemma": "zafukać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to snort, to snap at", "labels": ["archaic"]}], "aspect": "perfective"}
+{"lemma": "zagdakać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to cackle, to cluck"}], "aspect": "perfective"}
+{"lemma": "zahurkotać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to rumble, to clatter"}], "aspect": "perfective"}
+{"lemma": "zajedno", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "all the same, regardless; equally", "labels": ["archaic"]}]}
+{"lemma": "zajęczeć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to groan, to moan"}], "aspect": "perfective"}
+{"lemma": "zakatować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to torture to death, to beat to death"}], "aspect": "perfective"}
+{"lemma": "zaklekotać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to clatter, to rattle"}], "aspect": "perfective"}
+{"lemma": "zakołować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to circle, to wheel (in the air)"}], "aspect": "perfective"}
+{"lemma": "zakwilić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to whimper; to chirp"}], "aspect": "perfective"}
+{"lemma": "zakłapać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to snap (jaws, beak); to clatter, to bang (of shutters)"}]}
+{"lemma": "zalśnić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to glint, to gleam"}], "aspect": "perfective"}
+{"lemma": "zamajaczyć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to loom, to appear dimly"}], "aspect": "perfective"}
+{"lemma": "zamamlać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to mumble (toothlessly)"}]}
+{"lemma": "zamarzyć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "zamarzyć się – to long for, to start dreaming of"}], "aspect": "perfective"}
+{"lemma": "zamczysko", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "big old castle, castle ruins"}], "gender": "n"}
+{"lemma": "zamlaskać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to smack one's lips"}], "aspect": "perfective"}
+{"lemma": "zamotać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to tangle, to wrap; to confuse"}], "aspect": "perfective"}
+{"lemma": "zamruczeć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to purr; to murmur, to mutter"}], "aspect": "perfective"}
+{"lemma": "zamrugać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to blink"}], "aspect": "perfective"}
+{"lemma": "zamłócić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to thrash, to beat"}], "aspect": "perfective"}
+{"lemma": "zapachnieć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to smell (of), to give off a scent"}], "aspect": "perfective"}
+{"lemma": "zapełgać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to flicker (of a flame)", "labels": ["literary"]}], "aspect": "perfective"}
+{"lemma": "zapoprzedni", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "the one before the previous one"}]}
+{"lemma": "zapromieniować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to radiate (of pain)"}]}
+{"lemma": "zarzęzić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to wheeze, to rattle (in the throat)"}], "aspect": "perfective"}
+{"lemma": "zasapać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to puff, to pant"}], "aspect": "perfective"}
+{"lemma": "zastękać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to groan"}], "aspect": "perfective"}
+{"lemma": "zasuszony", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "dried (up), withered, wizened"}]}
+{"lemma": "zasyczeć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to hiss"}], "aspect": "perfective"}
+{"lemma": "zaszamotać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to struggle, to thrash about", "labels": ["rare"]}], "aspect": "perfective"}
+{"lemma": "zaszarżować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to charge (attack)"}], "aspect": "perfective"}
+{"lemma": "zaszeptać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to whisper", "labels": ["rare"]}], "aspect": "perfective"}
+{"lemma": "zaszlochać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to sob, to burst into sobs"}], "aspect": "perfective"}
+{"lemma": "zaszuścić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to rustle", "labels": ["rare"]}], "aspect": "perfective"}
+{"lemma": "zatargać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to drag, to haul; to tug"}], "aspect": "perfective"}
+{"lemma": "zatrofizowany", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "atrophied"}]}
+{"lemma": "zatrzepać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to flap, to flutter"}], "aspect": "perfective"}
+{"lemma": "zatupać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to stamp (one's feet)"}], "aspect": "perfective"}
+{"lemma": "zatłuc", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to beat to death, to club to death"}], "aspect": "perfective"}
+{"lemma": "zawahać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "zawahać się – to hesitate"}], "aspect": "perfective"}
+{"lemma": "zawarczeć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to growl, to snarl"}], "aspect": "perfective"}
+{"lemma": "zawibrować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to vibrate, to quiver"}], "aspect": "perfective"}
+{"lemma": "zawszyć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to infest with lice (zawszony – lousy, lice-ridden)"}], "aspect": "perfective"}
+{"lemma": "zawtórować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to join in, to echo, to accompany (with a sound)"}], "aspect": "perfective"}
+{"lemma": "zawyć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to howl, to let out a howl"}], "aspect": "perfective"}
+{"lemma": "załkać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to sob"}], "aspect": "perfective"}
+{"lemma": "zaśniedziały", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "tarnished, covered with verdigris"}]}
+{"lemma": "zaświszczeć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to whistle, to whizz (of wind, an arrow)"}], "aspect": "perfective"}
+{"lemma": "zaświtać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to dawn (on)"}], "aspect": "perfective"}
+{"lemma": "zbrylić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to clot, to cake (zbrylony – clotted, caked)"}], "aspect": "perfective"}
+{"lemma": "zdechły", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "dead (of an animal)"}]}
+{"lemma": "ześliznąć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "ześliznąć się – to slide down, to slip off"}], "aspect": "perfective"}
+{"lemma": "zgłuszyć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to muffle, to drown out"}], "aspect": "perfective"}
+{"lemma": "ziarenko", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little grain, seed", "labels": ["diminutive"]}], "gender": "n"}
+{"lemma": "ziarnko", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "grain (ziarnko kaszy – a grain of groats)"}], "gender": "n"}
+{"lemma": "ziubr", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(folk name) aurochs, wisent", "labels": ["dialectal"]}]}
+{"lemma": "zwierzaczek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little animal, critter", "labels": ["diminutive"]}], "gender": "m_anim"}
+{"lemma": "zwyżkować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to rise (of prices)"}], "aspect": "imperfective"}
+{"lemma": "zydelek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(small wooden) stool", "labels": ["diminutive"]}], "gender": "m_inan"}
+{"lemma": "zębisko", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "big ugly tooth"}], "gender": "n"}
+{"lemma": "ćwierkotać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to chirp, to twitter"}], "aspect": "imperfective"}
+{"lemma": "ćwierkotliwy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "chirpy, twittering"}]}
+{"lemma": "ładniutki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "pretty, sweet", "labels": ["diminutive"]}]}
+{"lemma": "łapsko", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(big, ugly) paw, mitt", "labels": ["colloquial"]}], "gender": "n"}
+{"lemma": "ławeczka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little bench", "labels": ["diminutive"]}], "gender": "f"}
+{"lemma": "ścieżynka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "narrow little path", "labels": ["diminutive"]}], "gender": "f"}
+{"lemma": "śmieszność", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "ridiculousness, absurdity"}], "gender": "f"}
+{"lemma": "śpiewnie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "melodiously, in a singsong way"}]}
+{"lemma": "światełko", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little light", "labels": ["diminutive"]}], "gender": "n"}
+{"lemma": "świeczka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "candle"}], "gender": "f"}
+{"lemma": "świątynka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "small temple, shrine", "labels": ["diminutive"]}], "gender": "f"}
+{"lemma": "źródełko", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little spring", "labels": ["diminutive"]}], "gender": "n"}
+{"lemma": "żelazisty", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "ferruginous, iron-like"}]}
+{"lemma": "żyłkowany", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "veined"}]}
+{"lemma": "żółtoszary", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "yellowish grey"}]}
+{"lemma": "żółwiowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "tortoise, turtle"}]}
+{"lemma": "żłobkować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to groove, to flute"}], "aspect": "imperfective"}

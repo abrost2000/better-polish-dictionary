@@ -16,7 +16,7 @@ for Polish (see [What differs from the Czech project](#what-differs-from-the-cze
 
 ## What's inside
 
-- **114,000 entries** with English definitions
+- **115,000 entries** with English definitions
 - **2 million inflected forms** linked to their entry, each with its grammatical description
 - **Gender** on nouns (masculine personal / animate / inanimate, feminine, neuter, plural-only)
 - **Aspect** on verbs, with the aspect partner (*robić* impf. ↔ *zrobić* pf.)
@@ -30,10 +30,10 @@ for Polish (see [What differs from the Czech project](#what-differs-from-the-cze
 | [FreeDict pol-eng](https://freedict.org/) | ~14k extra words Wiktionary lacks | see FreeDict |
 | [Tatoeba](https://tatoeba.org/) via manythings.org | 53k Polish–English sentence pairs | CC BY 2.0 FR |
 
-**Coverage:** on Sapkowski's *Ostatnie życzenie* (73k words), the dictionary resolves
-**94.5% of all words** before any gap-filling. Almost everything missing is character and
-place names, the Witcher's invented "Elder Speech", and a few hundred real words that
-gap-filling is meant to add (see [Status](#status)).
+**Coverage:** on Sapkowski's *Ostatnie życzenie* (73k words), the open sources alone
+resolve **94.5% of all words**; after gap-filling from that book, **99.2%**. What remains is
+the Witcher's invented "Elder Speech", invented creatures, sound effects (*bleblebleeee*) and
+junk in the ebook file.
 
 ## Using it in Yomitan
 
@@ -65,6 +65,33 @@ python3 tools/lookup.py coverage some-book.epub     # % of words covered + top m
 python3 build_dictionary.py --stats
 ```
 
+## Gap-filling from a book
+
+The open sources miss some words every book uses: diminutives (*kapelusik*), sound verbs
+(*zasyczeć*), archaic and dialect forms (*diaboł*, *prosim* = *prosimy*), Sapkowski-style
+clitics (*jakeśmy*, *głupiś*), and names. To fill them for a new book:
+
+```sh
+python3 processing/find_gaps.py book.epub   # → build/gaps-<book>.json, grouped:
+                                            #   known_lemma: real words without a definition
+                                            #   name: probable names; unknown: everything else
+```
+
+An AI coding agent (or you) then reviews the list and writes:
+
+- word entries (`lemma, pos, English meaning, labels` per line) →
+  `python3 processing/add_entries.py words list.tsv generated/<book>.jsonl`
+  (gender and aspect are filled in from PoliMorf automatically)
+- names, grammar-only (no descriptions, so no spoilers) →
+  `python3 processing/add_entries.py names names.tsv generated/<book>-names.jsonl`
+- one-off forms (dialect, clitics, ebook typos) → `generated/<book>.forms.tsv`
+
+then `python3 build_dictionary.py --refresh` and re-export. Policy: real archaic Polish is
+included and labelled; invented fantasy words are skipped. Entries written this way are
+tagged **AI** in Yomitan. Book text itself never goes into the repo.
+
+So far: *Ostatnie życzenie* → 594 word entries, 126 names, 130 extra forms.
+
 ## How it works
 
 - `build_dictionary.py` reads all sources into one SQLite database, `dictionary.db`:
@@ -84,7 +111,9 @@ build_dictionary.py       sources → dictionary.db
 pldict.py                 shared helpers: lookups, reading EPUBs, grammar-tag descriptions
 exporters/export_yomitan.py
 tools/lookup.py           look up words, measure coverage of a book
-generated/                gap-filled entries (JSON lines)
+processing/find_gaps.py   list a book's unresolved words, grouped for gap-filling
+processing/add_entries.py turn reviewed word/name lists into generated/ entries
+generated/                gap-filled entries (JSON lines) and extra forms (.forms.tsv)
 PLAN.md                   build plan and decisions
 ```
 
@@ -92,9 +121,7 @@ PLAN.md                   build plan and decisions
 
 - [x] Core dictionary: Wiktionary + PoliMorf + FreeDict + Tatoeba
 - [x] Yomitan export
-- [ ] Gap-filling from books: find unresolved words in an EPUB, write entries for the real
-      ones (archaic Polish included, invented fantasy words skipped; names get grammar-only
-      entries, no descriptions, to avoid spoilers)
+- [x] Gap-filling from books — done for *Ostatnie życzenie* (Witcher 1)
 - [ ] Kindle export (needs kindlegen from Amazon's Kindle Previewer)
 
 ## What differs from the Czech project

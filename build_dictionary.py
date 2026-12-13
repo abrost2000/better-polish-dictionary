@@ -386,6 +386,28 @@ def import_inflections(conn, wikt_forms=None):
             wikt_only.add(key)
         if key in wikt_only:          # PoliMorf tags are cleaner; use Wiktionary's only as fallback
             groups[key][0].add(tags)
+    # extra form → lemma links written by hand: generated/*.forms.tsv
+    #   form <TAB> lemma <TAB> pos <TAB> description (e.g. "dialectal 1st person pl.")
+    for path in sorted(GENERATED.glob("*.forms.tsv")):
+        for line in path.read_text(encoding="utf-8").splitlines():
+            p = [c.strip() for c in line.split("\t")]
+            if len(p) < 3 or line.startswith("#"):
+                continue
+            key = (p[0].lower(), p[1].lower(), p[2])
+            if key[1] not in known:
+                log(f"  warning: {path.name}: lemma '{p[1]}' has no entry (form '{p[0]}')")
+                continue
+            if key not in groups:
+                wikt_only.add(key)
+                groups[key][0].add(p[3] if len(p) > 3 else "")
+    # forms listed on generated entries (names PoliMorf doesn't know)
+    for js, in conn.execute("SELECT entry_json FROM entries WHERE source IN ('claude','grammar')"):
+        ent = json.loads(js)
+        for fm in ent.get("forms", []):
+            key = (fm["form"].lower(), ent["lemma"].lower(), ent["pos"])
+            if key[0] != key[1] and key not in groups:
+                wikt_only.add(key)
+                groups[key][0].add(fm.get("tags", ""))
     batch = []
     for (lf, ll, pos), (tags, labels) in groups.items():
         src = "wiktionary" if (lf, ll, pos) in wikt_only else "polimorf"

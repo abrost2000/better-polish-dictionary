@@ -39,13 +39,26 @@ def read_text(path):
     return raw
 
 
-def tokenize(text):
-    """Words as they appear (case kept). Hyphenated words are also split into parts."""
+def tokenize(text, known=None):
+    """Words as they appear (case kept).
+
+    Hyphenated words (when `known` is given): ebooks often keep line-break hyphens
+    ("pają-kowaty", "Blavi-ken"). The parts are joined unless every part is a real word
+    on its own ("biało-czerwony"), in which case the whole word and its parts are returned.
+    """
     out = []
     for m in WORD_RE.finditer(text):
         w = m.group(0)
-        out.append(w)
-        if "-" in w:
+        if "-" not in w:
+            out.append(w)
+            continue
+        joined = w.replace("-", "")
+        parts = w.split("-")
+        if known is not None and (joined.lower() in known
+                                  or not all(p.lower() in known for p in parts)):
+            out.append(joined)
+        else:
+            out.append(w)
             out.extend(w.split("-"))
     return out
 
@@ -121,7 +134,9 @@ def _describe_one(tag):
     if cls not in ("subst", "depr", "adj", "adja", "adjp", "adjc", "adv", "fin", "num",
                    "numcomp", "ppron12", "ppron3", "siebie", *VERB_CLASSES):
         # Wiktionary-style tag string ("genitive singular") or something unknown
-        return "" if ":" in tag else tag.replace("-", " ")
+        if re.fullmatch(r"[a-z0-9]+(:[a-z0-9.]+)*", tag) and ":" in tag:
+            return ""          # a PoliMorf tag class we don't describe
+        return tag if " " in tag else tag.replace("-", " ")
     out = []
     if cls == "fin":
         out.append("future" if "perf" in parts else "present")

@@ -36,9 +36,9 @@ def cmd_word(conn, words):
 
 
 def cmd_coverage(conn, path, top):
-    words = [w.lower() for w in pldict.tokenize(pldict.read_text(path))]
-    counts = Counter(words)
     known = pldict.known_forms(conn)
+    words = [w.lower() for w in pldict.tokenize(pldict.read_text(path), known)]
+    counts = Counter(words)
     hit = sum(c for w, c in counts.items() if w in known)
     missing = Counter({w: c for w, c in counts.items() if w not in known})
     print(f"{Path(path).name}: {len(words):,} words, {len(counts):,} distinct")
