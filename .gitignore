@@ -4,3 +4,9 @@ build/
 *.db-journal
 __pycache__/
 .DS_Store
+
+# ebooks used for gap-filling (copyrighted, never commit)
+*.epub
+*.mobi
+*.azw3
+*.pdf
