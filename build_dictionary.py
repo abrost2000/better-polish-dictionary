@@ -342,6 +342,14 @@ def import_generated(conn):
                 continue
             ent = json.loads(line)
             source = ent.pop("_source", "claude")
+            # same name/word gap-filled from several books: keep every form seen
+            prev = conn.execute("SELECT entry_json FROM entries WHERE lemma=? AND pos=? "
+                                "AND source IN ('claude','grammar')",
+                                (ent["lemma"], ent["pos"])).fetchone()
+            if prev:
+                old_forms = json.loads(prev[0]).get("forms", [])
+                have = {f["form"] for f in ent.get("forms", [])}
+                ent["forms"] = ent.get("forms", []) + [f for f in old_forms if f["form"] not in have]
             conn.execute("""INSERT OR REPLACE INTO entries
                 (lemma, lemma_lc, pos, gender, aspect, aspect_pair, entry_json, source, confidence)
                 VALUES (?,?,?,?,?,?,?,?,?)""",
