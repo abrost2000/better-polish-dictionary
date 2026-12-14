@@ -21,8 +21,15 @@ def connect():
 
 # ---------------------------------------------------------------- reading texts
 
+INVISIBLE = dict.fromkeys(map(ord, "\u00ad\u200b\u200c\u200d\u2060\ufeff"))  # soft hyphen, zero-width
+
+
 def read_text(path):
-    """Plain text from an .epub, .html or .txt file."""
+    """Plain text from an .epub, .html or .txt file (invisible soft hyphens removed)."""
+    return _read_text(path).translate(INVISIBLE)
+
+
+def _read_text(path):
     path = Path(path)
     if path.suffix.lower() == ".epub":
         parts = []
