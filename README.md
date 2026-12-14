@@ -16,7 +16,7 @@ for Polish (see [What differs from the Czech project](#what-differs-from-the-cze
 
 ## What's inside
 
-- **116,000 entries** with English definitions
+- **117,000 entries** with English definitions
 - **2 million inflected forms** linked to their entry, each with its grammatical description
 - **Gender** on nouns (masculine personal / animate / inanimate, feminine, neuter, plural-only)
 - **Aspect** on verbs, with the aspect partner (*robić* impf. ↔ *zrobić* pf.)
@@ -30,7 +30,7 @@ for Polish (see [What differs from the Czech project](#what-differs-from-the-cze
 | [FreeDict pol-eng](https://freedict.org/) | ~14k extra words Wiktionary lacks | see FreeDict |
 | [Tatoeba](https://tatoeba.org/) via manythings.org | 53k Polish–English sentence pairs | CC BY 2.0 FR |
 
-**Coverage** on the first four Witcher books, after gap-filling (open sources alone in brackets):
+**Coverage** on the Witcher saga, after gap-filling (open sources alone in brackets):
 
 | Book | Words | Coverage |
 |---|---|---|
@@ -38,6 +38,9 @@ for Polish (see [What differs from the Czech project](#what-differs-from-the-cze
 | *Miecz przeznaczenia* | 89k | **99.5%** (96.1%) |
 | *Krew elfów* | 79k | **99.6%** (97.2%) |
 | *Czas pogardy* | 84k | **99.5%** (95.7%) |
+| *Chrzest ognia* | 88k | **99.3%** (97.1%) |
+| *Wieża Jaskółki* | 113k | **99.3%** (96.4%) |
+| *Rozdroże kruków* | 55k | **99.0%** (95.9%) |
 
 What remains is the Witcher's invented "Elder Speech", invented creatures, sound effects
 (*bleblebleeee*) and junk in the ebook files.
@@ -125,7 +128,7 @@ then `python3 build_dictionary.py --refresh` and re-export. Policy: real archaic
 included and labelled; invented fantasy words are skipped. Entries written this way are
 tagged **AI** in Yomitan. Book text itself never goes into the repo.
 
-So far (Witcher 1–4): about 1,900 word entries, 580 names and 650 extra forms.
+So far (seven Witcher books): about 3,300 word entries, 1,100 names and 1,000 extra forms.
 `processing/clitics.py` suggests the archaic/dialect forms automatically (*jakem*, *strasznieście*, *pójdziem*, *ucieklim*); review its output before adding it.
 
 ## How it works
@@ -158,7 +161,7 @@ PLAN.md                   build plan and decisions
 
 - [x] Core dictionary: Wiktionary + PoliMorf + FreeDict + Tatoeba
 - [x] Yomitan export
-- [x] Gap-filling from books — done for Witcher 1–4
+- [x] Gap-filling from books — done for Witcher 1–6 and *Rozdroże kruków*
 - [x] Kindle export
 
 ## What differs from the Czech project
