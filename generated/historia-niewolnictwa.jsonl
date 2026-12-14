@@ -1,0 +1,167 @@
+{"lemma": "bezdniowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "not counted as corvée days (of extra unpaid labour)", "labels": ["historical"]}]}
+{"lemma": "bojowniczy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "militant, combative"}]}
+{"lemma": "chołop", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "kholop, slave (old Slavic word from which chłop derives)", "labels": ["historical"]}]}
+{"lemma": "chruściany", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "brushwood (adj.)"}]}
+{"lemma": "daremszczyzna", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "unpaid labour (beyond the serf's obligations)", "labels": ["historical"]}], "gender": "f"}
+{"lemma": "darmocha", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(historical) unpaid extra labour forced on serfs"}, {"definition_en": "(colloquial) freebie, something for nothing"}], "gender": "f"}
+{"lemma": "despocja", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "despotism"}], "gender": "f"}
+{"lemma": "dniówkowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "day-labour, daily (praca dniówkowa)"}]}
+{"lemma": "dominialny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "demesne, manorial (belonging to the lord's estate)", "labels": ["historical"]}]}
+{"lemma": "doświetlić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to light up (additionally)"}], "aspect": "perfective"}
+{"lemma": "drogość", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "dearness, high price", "labels": ["archaic"]}], "gender": "f"}
+{"lemma": "dwornik", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "estate steward, manor official", "labels": ["historical"]}], "gender": "m_pers"}
+{"lemma": "epocha", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "epoch", "labels": ["archaic"]}], "gender": "f"}
+{"lemma": "falendyszowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "of fine broadcloth (falendysz – fine woollen cloth)", "labels": ["historical"]}]}
+{"lemma": "folwarczno-pańszczyźniany", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "of the manor-and-serf-labour system (economy based on manor farms worked by serfs)", "labels": ["historical"]}]}
+{"lemma": "folwarek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "manor farm (variant of folwark)", "labels": ["dialectal"]}], "gender": "m_inan"}
+{"lemma": "gumnisko", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "threshing yard (by a barn)", "labels": ["archaic"]}], "gender": "n"}
+{"lemma": "infrastrukturalny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "infrastructural"}]}
+{"lemma": "kanalizować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to channel; to provide with sewers"}], "aspect": "imperfective"}
+{"lemma": "kapustny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "cabbage (adj.)"}]}
+{"lemma": "karazja", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "kersey (coarse woollen cloth)", "labels": ["historical"]}], "gender": "f"}
+{"lemma": "kilkunastogodzinny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "lasting a dozen or so hours"}]}
+{"lemma": "kilkunastokrotny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "more than tenfold"}]}
+{"lemma": "kilkuprocentowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "of a few percent"}]}
+{"lemma": "kombinatorstwo", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "scheming, wheeling and dealing"}], "gender": "n"}
+{"lemma": "komornica", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(historical) landless peasant woman, lodger (living in another's cottage)"}], "gender": "f"}
+{"lemma": "kompleksja", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(bodily) build, constitution"}], "gender": "f"}
+{"lemma": "kroniczka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little chronicle", "labels": ["diminutive"]}], "gender": "f"}
+{"lemma": "kundys", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "mongrel, cur (also as an insult)", "labels": ["colloquial"]}], "gender": "m_anim"}
+{"lemma": "kwartana", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "quartan fever (malaria with fevers every fourth day)", "labels": ["archaic"]}]}
+{"lemma": "latopisiec", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "chronicle, annals", "labels": ["archaic"]}], "gender": "m_pers"}
+{"lemma": "meliorować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to improve (land), to drain (fields)"}], "aspect": "imperfective"}
+{"lemma": "naddatek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "surplus, extra (na naddatek – in addition)"}], "gender": "m_inan"}
+{"lemma": "naddatkowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "extra, additional", "labels": ["archaic"]}]}
+{"lemma": "nadprzeciętny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "above-average"}]}
+{"lemma": "napsuć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to spoil, to damage (a lot)"}], "aspect": "perfective"}
+{"lemma": "narowny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "restive, balky (of a horse)", "labels": ["archaic"]}]}
+{"lemma": "natkać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to stuff, to cram (with)"}], "aspect": "perfective"}
+{"lemma": "nałajać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to scold", "labels": ["archaic"]}], "aspect": "perfective"}
+{"lemma": "niekarny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "undisciplined"}]}
+{"lemma": "nieludzkość", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "inhumanity"}], "gender": "f"}
+{"lemma": "nienawykły", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "unaccustomed (to)"}]}
+{"lemma": "nieodległy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "not distant, nearby"}]}
+{"lemma": "niepełnorolny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "smallholding (of a peasant: holding less than a full łan)", "labels": ["historical"]}]}
+{"lemma": "niepilność", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "lack of diligence, negligence"}], "gender": "f"}
+{"lemma": "niepróżny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "not empty, not idle"}]}
+{"lemma": "nierogaty", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "hornless"}]}
+{"lemma": "nierządność", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "disorder, anarchy", "labels": ["archaic"]}], "gender": "f"}
+{"lemma": "niesmaczno", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "distastefully, unpleasantly"}]}
+{"lemma": "niesumienność", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "unreliability, carelessness"}], "gender": "f"}
+{"lemma": "niezasobny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "not well-off, poor"}]}
+{"lemma": "niwelacyjny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "levelling"}]}
+{"lemma": "niższość", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "inferiority"}], "gender": "f"}
+{"lemma": "nobil", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "nobleman", "labels": ["archaic"]}], "gender": "m_pers"}
+{"lemma": "noblesa", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "nobility (as a class)", "labels": ["archaic"]}], "gender": "f"}
+{"lemma": "nędzarka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "pauper (woman)"}], "gender": "f"}
+{"lemma": "obmiar", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "measurement, survey"}], "gender": "m_inan"}
+{"lemma": "obserwancja", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "observance; (religious) Observants (branch of an order)"}], "gender": "f"}
+{"lemma": "obstrukcjonizm", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "obstructionism"}], "gender": "m_inan"}
+{"lemma": "obżenie", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "harvest workday (type of corvée labour)", "labels": ["historical"]}]}
+{"lemma": "oddaństwo", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "subjection, serfdom (cf. poddaństwo)", "labels": ["historical"]}]}
+{"lemma": "odrobkowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "labour (renta odrobkowa – labour rent, i.e. corvée)", "labels": ["historical"]}]}
+{"lemma": "odsądzić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "only in: odsądzić od czci i wiary – to vilify, to condemn utterly"}], "aspect": "perfective"}
+{"lemma": "okopciały", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "sooty, smoke-blackened"}]}
+{"lemma": "omłócić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to thresh"}], "aspect": "perfective"}
+{"lemma": "oprzędzać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to spin around, to wrap (in thread)", "labels": ["rare"]}], "aspect": "imperfective"}
+{"lemma": "osiedlisko", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "settlement site"}], "gender": "n"}
+{"lemma": "patrymonialny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "patrimonial (sądownictwo patrymonialne – the lord's jurisdiction over his serfs)", "labels": ["historical"]}]}
+{"lemma": "pełnorolny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "full-holding (of a peasant: holding a full share of land, a whole łan)", "labels": ["historical"]}]}
+{"lemma": "pełnołanowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "full-łan (of a farm: holding a whole łan)", "labels": ["historical"]}]}
+{"lemma": "pieskowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "dog-like, doggy", "labels": ["rare"]}]}
+{"lemma": "plastycznie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "vividly, graphically"}]}
+{"lemma": "podstarości", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "deputy starost (official managing a royal or noble estate)", "labels": ["historical"]}], "gender": "m_pers"}
+{"lemma": "podstoli", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "pantler (honorary noble office in old Poland)", "labels": ["historical"]}], "gender": "m_pers"}
+{"lemma": "pojmaniec", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "captive, prisoner", "labels": ["archaic"]}], "gender": "m_pers"}
+{"lemma": "pomiarkować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to figure out, to realise", "labels": ["archaic"]}], "aspect": "perfective"}
+{"lemma": "ponaprawiać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to repair (several things)"}], "aspect": "perfective"}
+{"lemma": "popleczniczka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(female) supporter, henchwoman"}], "gender": "f"}
+{"lemma": "porabować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to plunder", "labels": ["rare"]}], "aspect": "perfective"}
+{"lemma": "posesjonat", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "landowner (noble holding land)", "labels": ["historical"]}], "gender": "m_pers"}
+{"lemma": "postawać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to stand (for a while)", "labels": ["archaic"]}], "aspect": "imperfective"}
+{"lemma": "pozadniowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "beyond the set corvée days (of extra unpaid labour)", "labels": ["historical"]}]}
+{"lemma": "pozdychać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to die off (of animals)"}], "aspect": "perfective"}
+{"lemma": "połupać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to split (several)"}], "aspect": "perfective"}
+{"lemma": "pożytkować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to use, to make use of", "labels": ["archaic"]}], "aspect": "imperfective"}
+{"lemma": "prachłop", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "primeval peasant, proto-peasant"}]}
+{"lemma": "praszlachcic", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "proto-nobleman, primeval noble"}]}
+{"lemma": "preferencyjny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "preferential"}]}
+{"lemma": "propinacja", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "propination (the lord's monopoly on producing and selling alcohol on his estate)", "labels": ["historical"]}], "gender": "f"}
+{"lemma": "propinacyjny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "of propination (the lord's alcohol monopoly)", "labels": ["historical"]}]}
+{"lemma": "przehandlować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to trade off, to sell off"}], "aspect": "perfective"}
+{"lemma": "przeszuflować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to shovel over (grain)"}], "aspect": "perfective"}
+{"lemma": "przetrząsnąć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to search, to ransack"}], "aspect": "perfective"}
+{"lemma": "przewielebny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "most reverend (title of a priest)"}]}
+{"lemma": "przysiężny", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "sworn village official, sworn man (assisting the village head)", "labels": ["historical"]}]}
+{"lemma": "przystaw", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "overseer (of serfs' labour); (old) official escort", "labels": ["historical"]}], "gender": "m_pers"}
+{"lemma": "pseudonaukowiec", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "pseudoscientist"}], "gender": "m_pers"}
+{"lemma": "puchlina", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "dropsy, swelling"}], "gender": "f"}
+{"lemma": "półgrosz", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "half-grosz (old coin)", "labels": ["historical"]}], "gender": "m_inan"}
+{"lemma": "półprętowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "half-rod (old land measure)", "labels": ["historical"]}]}
+{"lemma": "półrolnik", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "half-holder (peasant holding half a łan of land)", "labels": ["historical"]}], "gender": "m_pers"}
+{"lemma": "półćwierciowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "eighth-share (of land: half a quarter)", "labels": ["historical"]}]}
+{"lemma": "półłanowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "half-łan (of a farm: holding half a łan of land)", "labels": ["historical"]}]}
+{"lemma": "referendarski", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "of the referendary (court of the crown referendaries, which heard peasants' complaints)", "labels": ["historical"]}]}
+{"lemma": "rozkrzewić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to spread, to propagate (an idea, practice)"}], "aspect": "perfective"}
+{"lemma": "rozsądzać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to judge, to settle (disputes)"}], "aspect": "imperfective"}
+{"lemma": "rugownik", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "village informer (appointed to report offences to the lord or court)", "labels": ["historical"]}], "gender": "m_pers"}
+{"lemma": "rugowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "of the village court of inquiry (sąd rugowy)", "labels": ["historical"]}]}
+{"lemma": "samowładczo", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "autocratically"}]}
+{"lemma": "samowładczy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "autocratic"}]}
+{"lemma": "samowładnie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "autocratically"}]}
+{"lemma": "schyłkowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "declining, late (of a period)"}]}
+{"lemma": "skalkulować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to calculate, to cost"}], "aspect": "perfective"}
+{"lemma": "sklecać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to cobble together", "labels": ["rare"]}], "aspect": "imperfective"}
+{"lemma": "skupywać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to buy up"}], "aspect": "imperfective"}
+{"lemma": "spasne", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "grazing levy (fee for pasturing animals)", "labels": ["historical"]}]}
+{"lemma": "spichlerzyk", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little granary", "labels": ["diminutive"]}], "gender": "m_inan"}
+{"lemma": "stargować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to haggle down", "labels": ["rare"]}], "aspect": "perfective"}
+{"lemma": "stugębny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "hundred-mouthed"}]}
+{"lemma": "szynkarski", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "tavern-keeper's", "labels": ["archaic"]}]}
+{"lemma": "taryfikator", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "tariff, schedule of rates"}], "gender": "m_inan"}
+{"lemma": "theatrum", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "theatre, spectacle (Latin)", "labels": ["archaic"]}], "gender": "n"}
+{"lemma": "trzeźwościowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "temperance (bractwo trzeźwościowe – temperance society)"}]}
+{"lemma": "trzyipółkrotnie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "three and a half times"}]}
+{"lemma": "trzyipółmilionowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "of three and a half million"}]}
+{"lemma": "ugorować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to lie fallow"}], "aspect": "imperfective"}
+{"lemma": "uporny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "stubborn, obstinate", "labels": ["archaic"]}]}
+{"lemma": "urąbać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to chop off"}], "aspect": "perfective"}
+{"lemma": "uszczegółowić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to specify, to detail"}], "aspect": "perfective"}
+{"lemma": "uwisnąć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to hang, to remain hanging", "labels": ["archaic"]}], "aspect": "perfective"}
+{"lemma": "wierdunek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "ferto (old unit of money, a quarter of a mark); (in the book) tax money", "labels": ["historical"]}]}
+{"lemma": "witanne", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "welcome levy (fee paid to a new lord)", "labels": ["historical"]}]}
+{"lemma": "wolnarek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(variant of folwark) manor farm", "labels": ["dialectal"]}]}
+{"lemma": "współmieszkaniec", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "fellow inhabitant, co-resident"}], "gender": "m_pers"}
+{"lemma": "wydźwigać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to lift out, to hoist", "labels": ["rare"]}], "aspect": "biaspectual"}
+{"lemma": "wykupne", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "redemption fee, ransom", "labels": ["historical"]}], "gender": "n"}
+{"lemma": "wykupny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "redeemable, purchasable", "labels": ["historical"]}]}
+{"lemma": "wymarzły", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "frozen (dead) (of crops)"}]}
+{"lemma": "wymoknąć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to get soaked, to rot from wet", "labels": ["rare"]}], "aspect": "perfective"}
+{"lemma": "wymłacać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to thresh", "labels": ["rare"]}], "aspect": "imperfective"}
+{"lemma": "wymłócić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to thresh (out)"}], "aspect": "perfective"}
+{"lemma": "wypoczwarzyć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to deform, to make monstrous (wypoczwarzony – deformed)"}], "aspect": "perfective"}
+{"lemma": "wytykacz", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "church inspector (checking parishioners' religious obligations)", "labels": ["historical"]}]}
+{"lemma": "wyżywieniowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "food, subsistence (adj.) (racja wyżywieniowa – food ration)"}]}
+{"lemma": "zabronować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to harrow"}], "aspect": "perfective"}
+{"lemma": "zaczadziały", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "poisoned by fumes; (figurative) besotted"}]}
+{"lemma": "zadurzały", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "stuffy, musty", "labels": ["rare"]}]}
+{"lemma": "zagrodniczy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "smallholder's (relating to zagrodnicy)", "labels": ["historical"]}]}
+{"lemma": "zagrodnik", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "smallholder (peasant with a cottage and garden but little or no field land)", "labels": ["historical"]}], "gender": "m_pers"}
+{"lemma": "zagórzanin", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "person from beyond the mountains", "labels": ["archaic"]}], "gender": "m_pers"}
+{"lemma": "zajezdny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "roadside (karczma zajezdna – coaching inn)", "labels": ["archaic"]}]}
+{"lemma": "zakopciały", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "sooty, smoke-blackened"}]}
+{"lemma": "zakrapiać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to put drops in; (colloquial) to wash down with alcohol (zakrapiany – boozy)"}], "aspect": "imperfective"}
+{"lemma": "zamoknąć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to get soaked"}], "aspect": "perfective"}
+{"lemma": "zaopatrzeniowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "supply, provisioning"}]}
+{"lemma": "zapamiętałość", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "frenzy, single-minded fury"}], "gender": "f"}
+{"lemma": "zbiegostwo", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "flight of serfs (peasants running away from their lord)", "labels": ["historical"]}], "gender": "n"}
+{"lemma": "zbydlęcić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to brutalise, to reduce to a beast"}], "aspect": "perfective"}
+{"lemma": "zdechlina", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "carrion; (colloquial) weakling"}], "gender": "f"}
+{"lemma": "znikczemnić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to make vile, to debase", "labels": ["archaic"]}], "aspect": "perfective"}
+{"lemma": "znędzniały", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "emaciated, wretched"}]}
+{"lemma": "zreferować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to report on, to present"}], "aspect": "perfective"}
+{"lemma": "zwiercić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to drill (through)", "labels": ["rare"]}], "aspect": "perfective"}
+{"lemma": "zwózka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "carting (in), hauling (of crops)"}], "gender": "f"}
+{"lemma": "ćwierćrolnik", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "quarter-holder (peasant holding a quarter of a łan)", "labels": ["historical"]}]}
+{"lemma": "ćwierćłanowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "quarter-łan", "labels": ["historical"]}]}
+{"lemma": "źwierciadło", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "mirror (old spelling of zwierciadło)", "labels": ["archaic"]}], "gender": "n"}

@@ -44,6 +44,10 @@ for Polish (see [What differs from the Czech project](#what-differs-from-the-cze
 | *Wieża Jaskółki* | 113k | **99.3%** (96.4%) |
 | *Rozdroże kruków* | 55k | **99.0%** (95.9%) |
 
+Non-fiction works too: on *Prawdziwa historia polskiego niewolnictwa* (a history of serfdom,
+75k words) coverage went from 95.6% to **97.3%**; the rest is mostly cited historians' names
+and the English-language bibliography.
+
 What remains is the Witcher's invented "Elder Speech", invented creatures, sound effects
 (*bleblebleeee*) and junk in the ebook files.
 
@@ -126,7 +130,16 @@ An AI coding agent (or you) then reviews the list and writes:
   `python3 processing/add_entries.py names names.tsv generated/<book>-names.jsonl`
 - one-off forms (dialect, clitics, ebook typos) → `generated/<book>.forms.tsv`
 
-then `python3 build_dictionary.py --refresh` and re-export. Policy: real archaic Polish is
+then `python3 build_dictionary.py --refresh` and re-export.
+
+Two helpers suggest links automatically (review their output before adding it):
+
+- `processing/clitics.py` – archaic personal endings and dialect forms (*jakem*, *pójdziem*)
+- `processing/oldspelling.py` – pre-1936 spellings in quotations and old prints
+  (*nayniebezpiecznieyszey* → *najniebezpieczniejszej*, *tradycyi* → *tradycji*)
+
+`processing/common_entries.py` generates book-independent entries: Roman numerals II–XXI
+(*w XVII wieku*), *XVII-wieczny*-type adjectives, and citation abbreviations (*oprac.*, *nakł.*). Policy: real archaic Polish is
 included and labelled; invented fantasy words are skipped. Entries written this way are
 tagged **AI** in Yomitan. Book text itself never goes into the repo.
 
@@ -134,7 +147,7 @@ Hand-written entries that also exist in Wikisłownik were checked against its Po
 definitions (996 entries, 2026-12-14); 25 were corrected or completed
 (`generated/wikislownik-review-fixes.tsv`, applied with `processing/fix_entries.py`).
 
-So far (seven Witcher books): about 3,300 word entries, 1,100 names and 1,000 extra forms.
+So far (seven Witcher books and one history book): 3060 hand-written word entries, 989 names and 813 extra forms.
 `processing/clitics.py` suggests the archaic/dialect forms automatically (*jakem*, *strasznieście*, *pójdziem*, *ucieklim*); review its output before adding it.
 
 ## How it works

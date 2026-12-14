@@ -70,3 +70,6 @@ missing a Wiktionary definition (*czarodziejka*, *elfka*, *królewna*…).
   **skip invented fantasy words** (Elder Speech etc.).
 - 2026-12-14 — Added Wikisłownik: Polish-only definitions (marked PL) for ~50k words with no
   English source; hand-written entries checked against it (25 of 996 fixed).
+- 2026-12-14 — Non-fiction (history of serfdom): added Roman numerals, citation abbreviations,
+  old-spelling helper, ~170 historical terms. Names still grammar-only (owner didn't ask for IDs).
+- 2026-12-14 — Owner: push everything to GitHub automatically when a piece of work is done.
