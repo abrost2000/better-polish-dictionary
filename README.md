@@ -52,6 +52,12 @@ full entry. Yomitan's Anki button can turn any lookup into a flashcard (via Anki
 1. Connect the Kindle by USB and copy `Polish-English.mobi` into its `documents/dictionaries/`
    folder. Kindles from 2024 on don't appear as a drive on a Mac; use the open-source
    [OpenMTP](https://openmtp.ganeshrvel.com/) to copy the file.
+   **Without a cable:** the Kindle's web browser can download it. Either open
+   `https://github.com/abrost2000/better-polish-dictionary/releases/latest/download/Polish-English.mobi`,
+   or serve it from your computer on the home network
+   (`python3 -m http.server 8000 --directory build/kindle`, then open
+   `http://<computer's IP>:8000/Polish-English.mobi` on the Kindle). The file lands in
+   `documents/` rather than `documents/dictionaries/`, and the Kindle still recognises it.
 2. Eject, then open a Polish book and long-press a word. In the pop-up, tap the dictionary
    name and choose **Polish-English** (the book must be marked as Polish; most are).
 
