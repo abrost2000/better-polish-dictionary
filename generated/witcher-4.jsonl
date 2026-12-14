@@ -58,7 +58,7 @@
 {"lemma": "hiberna", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "winter quarters tax (old military levy)", "labels": ["historical"]}], "gender": "f"}
 {"lemma": "historyjka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little story, anecdote", "labels": ["diminutive"]}], "gender": "f"}
 {"lemma": "imć", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(title) sir, his honour (Imć pan – the honourable Mr)", "labels": ["archaic"]}], "gender": "m_pers"}
-{"lemma": "kaplerz", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "mail coat, chainmail", "labels": ["archaic"]}], "gender": "m_inan"}
+{"lemma": "kaplerz", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "gorget (armour protecting the neck and collarbones)", "labels": ["archaic"]}, {"definition_en": "breast medallion with an image of the Virgin Mary", "labels": ["archaic"]}, {"definition_en": "costly winter coat", "labels": ["archaic"]}], "gender": "m_inan", "checked_against": "Wikisłownik"}
 {"lemma": "kaprifolium", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "honeysuckle (Lonicera caprifolium)"}]}
 {"lemma": "kartelusz", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "scrap of paper, note", "labels": ["archaic"]}], "gender": "m_inan"}
 {"lemma": "kasztanowowłosy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "chestnut-haired"}]}
@@ -66,7 +66,7 @@
 {"lemma": "kawerna", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "cavern"}], "gender": "f"}
 {"lemma": "kilkunastoletni", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "teenage, in one's teens"}]}
 {"lemma": "klejmo", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "brand, stamp (on a horse or object)", "labels": ["archaic"]}]}
-{"lemma": "klerk", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "clerk"}], "gender": "m_pers"}
+{"lemma": "klerk", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "clerk, official"}, {"definition_en": "wandering medieval scholar", "labels": ["literary"]}], "gender": "m_pers", "checked_against": "Wikisłownik"}
 {"lemma": "kokodryl", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "crocodile", "labels": ["archaic", "dialectal"]}]}
 {"lemma": "komiliton", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "fellow student, comrade", "labels": ["archaic"]}], "gender": "m_pers"}
 {"lemma": "komorzy", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "chamberlain", "labels": ["historical"]}], "gender": "m_pers"}
@@ -110,7 +110,7 @@
 {"lemma": "nieprzezpiecznie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "dangerously (rustic misspelling of niebezpiecznie)"}]}
 {"lemma": "nieprzezpieczny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "dangerous (misspelling of niebezpieczny, imitating rustic speech)"}]}
 {"lemma": "nieprzypadkowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "not accidental, deliberate"}]}
-{"lemma": "nieprzystojny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "improper, unseemly", "labels": ["literary"]}]}
+{"lemma": "nieprzystojny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "unattractive, plain (of a man)"}, {"definition_en": "improper, unseemly", "labels": ["dated"]}], "checked_against": "Wikisłownik"}
 {"lemma": "nietrafny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "inaccurate, wide of the mark"}]}
 {"lemma": "nieustraszenie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "fearlessly"}]}
 {"lemma": "niewczesny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "untimely, ill-timed"}]}
@@ -379,7 +379,7 @@
 {"lemma": "zastrugać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to sharpen (to a point) (zastrugany – sharpened)"}], "aspect": "perfective"}
 {"lemma": "zatratować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to trample to death"}], "aspect": "perfective"}
 {"lemma": "zatrzciniony", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "overgrown with reeds"}]}
-{"lemma": "zawidzieć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to see, to catch sight of", "labels": ["archaic"]}], "aspect": "biaspectual"}
+{"lemma": "zawidzieć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to envy, to begrudge", "labels": ["archaic"]}, {"definition_en": "to hate; to seem; to take a liking to", "labels": ["archaic"]}], "aspect": "biaspectual", "checked_against": "Wikisłownik"}
 {"lemma": "zawilgotnieć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to get damp"}], "aspect": "perfective"}
 {"lemma": "zaśmiardły", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "foul-smelling, stinking"}]}
 {"lemma": "zażynek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(zażynki) harvest-start festival", "labels": ["archaic"]}], "gender": "m_inan"}
@@ -408,7 +408,7 @@
 {"lemma": "łajdacki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "villainous, rascally", "labels": ["colloquial"]}]}
 {"lemma": "łopatonosy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "shovel-nosed"}]}
 {"lemma": "łoskotać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to clatter, to rattle"}], "aspect": "imperfective"}
-{"lemma": "łyczek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little sip", "labels": ["diminutive"]}], "gender": "m_pers"}
+{"lemma": "łyczek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little sip"}, {"definition_en": "petty townsman", "labels": ["archaic", "scornful"]}], "gender": "m_pers", "checked_against": "Wikisłownik"}
 {"lemma": "łęczysko", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "bow stave, body of a bow"}], "gender": "n"}
 {"lemma": "ściepka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "whip-round, collection", "labels": ["colloquial"]}], "gender": "f"}
 {"lemma": "ślimaczek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little snail", "labels": ["diminutive"]}], "gender": "m_anim"}

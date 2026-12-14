@@ -49,6 +49,7 @@ EXTRA_TAGS = [
     ["pf.", "grammar", 0, "perfective aspect", 0],
     ["impf./pf.", "grammar", 0, "biaspectual", 0],
     ["AI", "source", 0, "entry written by Claude during gap-filling — double-check", 0],
+    ["PL", "source", 0, "Polish definition from Wikisłownik (no English source available)", 0],
 ]
 
 
@@ -70,16 +71,22 @@ def structured(ent, source):
     if head:
         content.append({"tag": "div", "content": small(" · ".join(head), {"color": "#888"})})
 
+    if ent.get("translations_en"):
+        content.append({"tag": "div", "content": [small("EN ", {"fontWeight": "bold"}),
+                                                  ", ".join(ent["translations_en"])]})
     items = []
     for s in ent.get("senses", []):
         li = []
+        text, is_pl = pldict.sense_text(s)
+        if is_pl:
+            li.append(small("PL ", {"fontWeight": "bold", "color": "#a33"}))
         if s.get("labels"):
             li.append(small(f"({', '.join(s['labels'])}) ", {"fontStyle": "italic"}))
-        li.append(s["definition_en"])
+        li.append(text)
         for ex in s.get("examples", [])[:2]:
             li.append({"tag": "div", "content": small(
                 [{"tag": "span", "style": {"fontStyle": "italic"}, "content": ex["pl"]},
-                 f" — {ex['en']}"], {"color": "#666"})})
+                 f" — {ex['en']}" if ex.get("en") else ""], {"color": "#666"})})
         items.append({"tag": "li", "content": li})
     if items:
         content.append({"tag": "ol", "content": items})
@@ -116,6 +123,8 @@ def main():
             tags.append(pldict.ASPECT_LABELS[ent["aspect"]])
         if source == "claude":
             tags.append("AI")
+        elif source == "wikislownik":
+            tags.append("PL")
         score = -2 if pos == "proper_noun" else 0
         terms.append([lemma, "", " ".join(tags), "", score, structured(ent, source), seq, ""])
         lemma_display[lemma_lc].append((lemma, pos))
@@ -144,7 +153,7 @@ def main():
         "targetLanguage": "en",
         "author": "polish_dict (built locally)",
         "description": "Polish-English dictionary with full inflection coverage.",
-        "attribution": ("English Wiktionary via kaikki.org (CC BY-SA); PoliMorf / SGJP "
+        "attribution": ("English Wiktionary and Wikisłownik via kaikki.org (CC BY-SA); PoliMorf / SGJP "
                         "(BSD); FreeDict pol-eng; Tatoeba (CC BY)."),
     }
     tag_bank = [[name, cat, 0, notes, 0] for name, cat, notes in POS_TAGS.values()] + EXTRA_TAGS

@@ -3,7 +3,7 @@
 {"lemma": "astrolożka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(female) astrologer"}], "gender": "f"}
 {"lemma": "badaczka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(female) researcher"}], "gender": "f"}
 {"lemma": "bagienko", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "small bog", "labels": ["diminutive"]}], "gender": "n"}
-{"lemma": "bezpieczność", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "safety, security", "labels": ["archaic"]}], "gender": "f"}
+{"lemma": "bezpieczność", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "safety, security", "labels": ["archaic"]}, {"definition_en": "carelessness; boldness", "labels": ["Old Polish"]}], "gender": "f", "checked_against": "Wikisłownik"}
 {"lemma": "białoryb", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(in fishing) coarse fish, whitefish"}], "gender": "m_anim"}
 {"lemma": "brokiloński", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "of Brokilon (adjective from the place name)"}]}
 {"lemma": "bruggeński", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "of Brugge (adjective from the place name)"}]}
@@ -23,8 +23,8 @@
 {"lemma": "cynobrorudy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "cinnabar red"}]}
 {"lemma": "cyzelerka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "chasing (decorative metalwork)"}], "gender": "f"}
 {"lemma": "czarnopióry", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "black-feathered"}]}
-{"lemma": "czternastak", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "fourteen-year-old (boy)"}], "gender": "m_pers"}
-{"lemma": "darniówka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "turf (sod), turf grass"}], "gender": "f"}
+{"lemma": "czternastak", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "fourteen-pointer (stag with fourteen-tined antlers)"}, {"definition_en": "fourteen-year-old", "labels": ["colloquial"]}], "gender": "m_pers", "checked_against": "Wikisłownik"}
+{"lemma": "darniówka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "pine vole (small rodent)"}, {"definition_en": "turf hoe (for cutting sod)"}], "gender": "f", "checked_against": "Wikisłownik"}
 {"lemma": "dawien", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "only in: od dawien dawna – since time immemorial"}]}
 {"lemma": "delikacik", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "delicate little thing, softie", "labels": ["diminutive"]}], "gender": "m_pers"}
 {"lemma": "dereszek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little roan horse", "labels": ["diminutive"]}]}
@@ -38,7 +38,7 @@
 {"lemma": "dworny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "courtly, polite", "labels": ["archaic"]}]}
 {"lemma": "dyfidencja", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "distrust", "labels": ["archaic"]}]}
 {"lemma": "dystorsja", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "distortion; sprain"}], "gender": "f"}
-{"lemma": "dziesiątek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "ten, group of ten (dziesiątkami – by the dozen)"}], "gender": "m_inan"}
+{"lemma": "dziesiątek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "ten, group of ten (dziesiątkami – by the dozen)"}, {"definition_en": "decade (ten years)"}], "gender": "m_inan", "checked_against": "Wikisłownik"}
 {"lemma": "dziwaczka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "eccentric, oddball (woman)"}], "gender": "f"}
 {"lemma": "ekstraordynaryjny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "extraordinary", "labels": ["archaic"]}]}
 {"lemma": "emigrantka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(female) emigrant"}], "gender": "f"}
@@ -240,7 +240,7 @@
 {"lemma": "rektyfikacyjny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "rectification (kolumna rektyfikacyjna – distillation column)"}]}
 {"lemma": "reszteczka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little remainder, the rest", "labels": ["diminutive"]}]}
 {"lemma": "robal", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "worm, bug", "labels": ["colloquial"]}], "gender": "m_anim"}
-{"lemma": "rogóżka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "straw mat, rush mat"}], "gender": "f"}
+{"lemma": "rogóżka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "straw mat, rush mat; doormat"}], "gender": "f", "checked_against": "Wikisłownik"}
 {"lemma": "rokoszanin", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "rebel (in a nobles' rebellion)", "labels": ["historical"]}], "gender": "m_pers"}
 {"lemma": "ront", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "patrol, round (of guards)", "labels": ["archaic"]}], "gender": "m_inan"}
 {"lemma": "rozdmuchać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to blow up, to fan (flames); to blow out of proportion"}], "aspect": "perfective"}

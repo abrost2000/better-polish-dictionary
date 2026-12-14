@@ -9,6 +9,7 @@ Usage:
 Sources (see PLAN.md):
     data/kaikki/kaikki-polish.jsonl.gz       English Wiktionary, Polish entries
     data/freedict/pol-eng/pol-eng.tei        FreeDict Polish-English
+    data/plwiktionary/raw-wiktextract-data…  Wikisłownik (Polish Wiktionary): Polish definitions
     data/tatoeba/pol.txt                     Tatoeba sentence pairs
     data/polimorf/polimorf-*.tab.gz          PoliMorf inflection table
     generated/*.jsonl                        entries written during gap-filling (kept in git)
@@ -39,7 +40,7 @@ CREATE TABLE entries (
     aspect TEXT,                  -- imperfective, perfective, biaspectual (verbs)
     aspect_pair TEXT,             -- aspect partner lemma (verbs)
     entry_json TEXT NOT NULL,
-    source TEXT NOT NULL,         -- wiktionary, freedict, claude, grammar
+    source TEXT NOT NULL,         -- wiktionary, freedict, wikislownik, claude, grammar
     confidence REAL DEFAULT 1.0,
     UNIQUE(lemma, pos)
 );
@@ -330,6 +331,82 @@ def import_freedict(conn):
     log(f"FreeDict: {len(rows):,} new entries (words Wiktionary lacks)")
 
 
+# ---------------------------------------------------------------- Wikisłownik (Polish Wiktionary)
+
+PL_RAW_LABELS = {"stpol.": "Old Polish", "przest.": "obsolete", "daw.": "archaic",
+                 "gw.": "dialectal", "pot.": "colloquial", "książk.": "literary",
+                 "rzad.": "rare", "wulg.": "vulgar", "żart.": "humorous", "poet.": "poetic"}
+PL_TAGS = REGISTER_TAGS | {"diminutive", "augmentative", "pejorative", "endearing"}
+
+
+def import_wikislownik(conn):
+    """Polish-language definitions for words no other source has (shown marked 'PL')."""
+    path = DATA / "plwiktionary/raw-wiktextract-data.jsonl.gz"
+    if not path.exists():
+        log("Wikisłownik: not downloaded, skipped")
+        return []
+    existing = {r[0] for r in conn.execute("SELECT lemma_lc FROM entries")}
+    merged, forms, n_en = {}, [], 0
+    with gzip.open(path, "rt", encoding="utf-8") as f:
+        for line in f:
+            e = json.loads(line)
+            if e.get("lang_code") != "pl":
+                continue
+            word = e.get("word", "").strip()
+            pos = POS_MAP.get(e.get("pos")) or {"adv_phrase": "phrase", "adj_phrase": "phrase"}.get(e.get("pos"))
+            if not word or not pos or word.lower() in existing:
+                continue
+            if "form-of" in (e.get("tags") or []):
+                continue
+            senses = []
+            for s in e.get("senses", []):
+                if s.get("form_of") or "form-of" in (s.get("tags") or []) or not s.get("glosses"):
+                    continue
+                gl = s["glosses"][-1].strip()
+                if not gl:
+                    continue
+                sense = {"definition_pl": gl}
+                labels = sorted({t.replace("-", " ") for t in (s.get("tags") or []) if t in PL_TAGS}
+                                | {PL_RAW_LABELS[r] for r in (s.get("raw_tags") or []) if r in PL_RAW_LABELS})
+                if labels:
+                    sense["labels"] = labels
+                ex = [x["text"] for x in (s.get("examples") or []) if x.get("text") and len(x["text"]) < 160]
+                if ex:
+                    sense["examples"] = [{"pl": ex[0]}]
+                senses.append(sense)
+            if not senses:
+                continue
+            key = (word, pos)
+            ent = merged.setdefault(key, {"lemma": word, "pos": pos, "senses": [], "pl_only": True})
+            ent["senses"].extend(senses)
+            en = list(dict.fromkeys(t["word"] for t in (e.get("translations") or [])
+                                    if t.get("lang_code") == "en" and t.get("word")))
+            if en and "translations_en" not in ent:
+                ent["translations_en"] = en[:6]
+                n_en += 1
+            tags = set(e.get("tags") or [])
+            if pos in ("noun", "proper_noun") and "gender" not in ent:
+                g = ("m_pers" if {"masculine", "person"} <= tags or "virile" in tags else
+                     "m_anim" if {"masculine", "animate"} <= tags else
+                     "m_inan" if "masculine" in tags else
+                     "f" if "feminine" in tags else "n" if "neuter" in tags else None)
+                if g:
+                    ent["gender"] = g
+            for fm in e.get("forms") or []:
+                ft = fm.get("form", "")
+                if ft and " " not in ft and ft.lower() != word.lower():
+                    forms.append((ft, word, pos, " ".join(fm.get("tags") or [])))
+    rows = [(w, w.lower(), p, ent.get("gender"), None, None,
+             json.dumps(ent, ensure_ascii=False), "wikislownik", 0.95)
+            for (w, p), ent in merged.items()]
+    conn.executemany("""INSERT OR IGNORE INTO entries
+        (lemma, lemma_lc, pos, gender, aspect, aspect_pair, entry_json, source, confidence)
+        VALUES (?,?,?,?,?,?,?,?,?)""", rows)
+    conn.commit()
+    log(f"Wikisłownik: {len(rows):,} new entries (Polish definitions; {n_en} with English translations)")
+    return forms
+
+
 # ---------------------------------------------------------------- generated entries
 
 def import_generated(conn):
@@ -358,6 +435,9 @@ def import_generated(conn):
                  json.dumps(ent, ensure_ascii=False), source,
                  0.8 if source == "claude" else 1.0))
             n += 1
+    # a word written by hand replaces a Polish-only Wikisłownik entry for it
+    conn.execute("""DELETE FROM entries WHERE source='wikislownik' AND lemma_lc IN
+                    (SELECT lemma_lc FROM entries WHERE source IN ('claude','grammar'))""")
     conn.commit()
     log(f"Generated: {n:,} entries from generated/")
 
@@ -562,9 +642,10 @@ def main():
     conn.execute("PRAGMA synchronous=OFF")
     conn.executescript(SCHEMA)
     wikt_forms = import_wiktionary(conn)
-    save_wikt_forms(conn, wikt_forms)
     import_freedict(conn)
     import_generated(conn)
+    wikt_forms += import_wikislownik(conn)    # only words no source above has
+    save_wikt_forms(conn, wikt_forms)
     import_inflections(conn, wikt_forms)
     import_tatoeba(conn)
     attach_tatoeba_examples(conn)

@@ -30,9 +30,12 @@ def cmd_word(conn, words):
             if how is not None:
                 head += f"   ← {how or 'form'}"
             print(head + f"   <{src}>")
+            if ent.get("translations_en"):
+                print(f"     EN: {', '.join(ent['translations_en'])}")
             for s in ent.get("senses", [])[:4]:
                 lab = f" ({', '.join(s['labels'])})" if s.get("labels") else ""
-                print(f"     - {s['definition_en']}{lab}")
+                text, is_pl = pldict.sense_text(s)
+                print(f"     - {'[PL] ' if is_pl else ''}{text}{lab}")
 
 
 def cmd_coverage(conn, path, top):

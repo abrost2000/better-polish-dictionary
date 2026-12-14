@@ -63,15 +63,20 @@ def entry_html(ent, source):
         gram.append(a)
     if source == "claude":
         gram.append("[AI]")
+    elif source == "wikislownik":
+        gram.append("[PL]")
     parts = [f"<i>{esc(' · '.join(gram))}</i>"]
+    if ent.get("translations_en"):
+        parts.append(f"<b>EN:</b> {esc(', '.join(ent['translations_en']))}")
     senses = ent.get("senses", [])[:MAX_SENSES]
     for i, s in enumerate(senses, 1):
         lab = f"<i>({esc(', '.join(s['labels']))})</i> " if s.get("labels") else ""
         num = f"<b>{i}.</b> " if len(senses) > 1 else ""
-        line = f"{num}{lab}{esc(s['definition_en'])}"
+        text, is_pl = pldict.sense_text(s)
+        line = f"{num}{'<b>PL</b> ' if is_pl else ''}{lab}{esc(text)}"
         ex = (s.get("examples") or [])[:1]
         if ex:
-            line += f" <i>{esc(ex[0]['pl'])}</i> – {esc(ex[0]['en'])}"
+            line += f" <i>{esc(ex[0]['pl'])}</i>" + (f" – {esc(ex[0]['en'])}" if ex[0].get("en") else "")
         parts.append(line)
     for ex in ent.get("tatoeba", [])[:1]:
         parts.append(f"<i>{esc(ex['pl'])}</i> – {esc(ex['en'])}")
@@ -111,9 +116,9 @@ def write_opf(files, n_entries, n_forms):
         f'<?xml version="1.0" encoding="utf-8"?><html><head><meta http-equiv="Content-Type" '
         f'content="text/html; charset=utf-8"/></head><body><h1>{DICT_NAME}</h1>'
         f"<p>{n_entries:,} entries, {n_forms:,} inflected forms.</p>"
-        "<p>Sources: English Wiktionary via kaikki.org (CC BY-SA), PoliMorf/SGJP (BSD), "
+        "<p>Sources: English Wiktionary and Wikisłownik via kaikki.org (CC BY-SA), PoliMorf/SGJP (BSD), "
         "FreeDict pol-eng, Tatoeba (CC BY). Entries marked [AI] were written during "
-        "gap-filling.</p></body></html>", encoding="utf-8")
+        "gap-filling; [PL] entries have only a Polish definition (from Wikisłownik).</p></body></html>", encoding="utf-8")
     opf = f"""<?xml version="1.0" encoding="utf-8"?>
 <package unique-identifier="uid" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <metadata>

@@ -64,7 +64,7 @@
 {"lemma": "lafa", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(soldier's) pay, wages", "labels": ["archaic"]}], "gender": "f"}
 {"lemma": "ludno", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "crowded, populous"}]}
 {"lemma": "magnetycznie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "magnetically"}]}
-{"lemma": "magnifika", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(title) magnificence (of a rector)"}], "gender": "f"}
+{"lemma": "magnifika", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "the rector's wife; Her Magnificence", "labels": ["jocular"]}], "gender": "f", "checked_against": "Wikisłownik"}
 {"lemma": "mandritto", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "mandritto (fencing: a forehand cut from the right)", "labels": ["fencing", "Italian"]}]}
 {"lemma": "margrabina", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "margravine"}], "gender": "f"}
 {"lemma": "margrabiowski", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "margrave's"}]}
@@ -161,7 +161,7 @@
 {"lemma": "sołtysowa", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "village head's wife"}], "gender": "f"}
 {"lemma": "spatrolować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to patrol"}], "aspect": "perfective"}
 {"lemma": "spuchły", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "swollen"}]}
-{"lemma": "starka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "starka (aged rye vodka)"}], "gender": "f"}
+{"lemma": "starka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "starka (aged rye vodka)"}, {"definition_en": "old woman (of one's wife)", "labels": ["colloquial"]}, {"definition_en": "grandma (Silesia)", "labels": ["dialectal"]}], "gender": "f", "checked_against": "Wikisłownik"}
 {"lemma": "stukotać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to clatter, to rattle"}], "aspect": "imperfective"}
 {"lemma": "stópka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little foot", "labels": ["diminutive"]}], "gender": "f"}
 {"lemma": "subkonto", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "sub-account"}], "gender": "n"}

@@ -68,3 +68,5 @@ missing a Wiktionary definition (*czarodziejka*, *elfka*, *królewna*…).
   genitive"), no descriptions, to avoid spoilers.
 - 2026-12-13 — Rare words: write entries for **real archaic Polish** (tagged archaic);
   **skip invented fantasy words** (Elder Speech etc.).
+- 2026-12-14 — Added Wikisłownik: Polish-only definitions (marked PL) for ~50k words with no
+  English source; hand-written entries checked against it (25 of 996 fixed).

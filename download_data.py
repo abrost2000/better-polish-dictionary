@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Download the source data into data/ (about 230 MB). Safe to re-run: existing files are skipped.
+"""Download the source data into data/ (about 370 MB). Safe to re-run: existing files are skipped.
 
     python3 download_data.py
 """
@@ -52,6 +52,10 @@ def main():
     if not (DATA / "freedict/pol-eng/pol-eng.tei").exists():
         with tarfile.open(src) as t:
             t.extractall(DATA / "freedict", filter="data")
+
+    print("Wikisłownik / Polish Wiktionary (kaikki.org)")
+    get("https://kaikki.org/plwiktionary/raw-wiktextract-data.jsonl.gz",
+        DATA / "plwiktionary/raw-wiktextract-data.jsonl.gz")
 
     print("Tatoeba pol-eng (manythings.org)")
     z = get("https://www.manythings.org/anki/pol-eng.zip", DATA / "tatoeba/pol-eng.zip")

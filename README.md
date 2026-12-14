@@ -16,8 +16,9 @@ for Polish (see [What differs from the Czech project](#what-differs-from-the-cze
 
 ## What's inside
 
-- **117,000 entries** with English definitions
-- **2 million inflected forms** linked to their entry, each with its grammatical description
+- **168,000 entries**: 117,000 with English definitions, plus 50,000 rarer words (archaic,
+  dialect, diminutives…) with a Polish definition from Wikisłownik, marked **PL**
+- **2.4 million inflected forms** linked to their entry, each with its grammatical description
 - **Gender** on nouns (masculine personal / animate / inanimate, feminine, neuter, plural-only)
 - **Aspect** on verbs, with the aspect partner (*robić* impf. ↔ *zrobić* pf.)
 - Usage labels (archaic, colloquial, vulgar…), pronunciation (IPA), short etymologies
@@ -29,6 +30,7 @@ for Polish (see [What differs from the Czech project](#what-differs-from-the-cze
 | [PoliMorf](http://zil.ipipan.waw.pl/PoliMorf) (SGJP + Morfologik) | form → lemma table, 5.3M forms | BSD-2 |
 | [FreeDict pol-eng](https://freedict.org/) | ~14k extra words Wiktionary lacks | see FreeDict |
 | [Tatoeba](https://tatoeba.org/) via manythings.org | 53k Polish–English sentence pairs | CC BY 2.0 FR |
+| [Wikisłownik](https://pl.wiktionary.org/) (Polish Wiktionary) via kaikki.org | 50k extra words with Polish definitions; reference for checking hand-written entries | CC BY-SA |
 
 **Coverage** on the Witcher saga, after gap-filling (open sources alone in brackets):
 
@@ -90,7 +92,7 @@ On Apple Silicon Macs kindlegen (an Intel program) needs Rosetta 2:
 Needs only Python 3.10+; no extra packages.
 
 ```sh
-python3 download_data.py              # ~230 MB into data/
+python3 download_data.py              # ~370 MB into data/
 python3 build_dictionary.py           # builds dictionary.db (~1 minute)
 python3 exporters/export_yomitan.py   # writes build/Polish-English-yomitan.zip
 ```
@@ -127,6 +129,10 @@ An AI coding agent (or you) then reviews the list and writes:
 then `python3 build_dictionary.py --refresh` and re-export. Policy: real archaic Polish is
 included and labelled; invented fantasy words are skipped. Entries written this way are
 tagged **AI** in Yomitan. Book text itself never goes into the repo.
+
+Hand-written entries that also exist in Wikisłownik were checked against its Polish
+definitions (996 entries, 2026-12-14); 25 were corrected or completed
+(`generated/wikislownik-review-fixes.tsv`, applied with `processing/fix_entries.py`).
 
 So far (seven Witcher books): about 3,300 word entries, 1,100 names and 1,000 extra forms.
 `processing/clitics.py` suggests the archaic/dialect forms automatically (*jakem*, *strasznieście*, *pójdziem*, *ucieklim*); review its output before adding it.
@@ -179,4 +185,4 @@ PLAN.md                   build plan and decisions
 ## Licence
 
 Code: MIT (see `LICENSE`, inherited from the Czech project). The built dictionary contains
-Wiktionary content and is therefore CC BY-SA; see the source table above for the other data.
+Wiktionary and Wikisłownik content and is therefore CC BY-SA; see the source table above for the other data.

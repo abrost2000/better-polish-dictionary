@@ -102,7 +102,7 @@
 {"lemma": "namiękły", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "soaked, soggy"}]}
 {"lemma": "napatrzyć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "napatrzyć się – to look one's fill (at)"}], "aspect": "perfective"}
 {"lemma": "napłakać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to cry a lot; napłakać się – to have a good cry"}], "aspect": "perfective"}
-{"lemma": "narychtować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to prepare, to get ready", "labels": ["archaic"]}], "aspect": "perfective"}
+{"lemma": "narychtować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to prepare, to get ready", "labels": ["dialectal"]}], "aspect": "perfective", "checked_against": "Wikisłownik"}
 {"lemma": "naszczać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to piss", "labels": ["vulgar"]}], "aspect": "perfective"}
 {"lemma": "nawpadać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to fall in (many)"}, {"definition_en": "nawpadać się – to get into trouble"}], "aspect": "perfective"}
 {"lemma": "nałapać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to catch (a lot of)"}], "aspect": "perfective"}
@@ -239,7 +239,7 @@
 {"lemma": "spąsowiały", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "flushed crimson"}]}
 {"lemma": "spąsowieć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to flush crimson, to blush deeply"}], "aspect": "perfective"}
 {"lemma": "studentka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(female) student"}], "gender": "f"}
-{"lemma": "sumka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little sum, sum (of money)", "labels": ["diminutive"]}], "gender": "f"}
+{"lemma": "sumka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little sum, sum (of money)"}, {"definition_en": "leather pouch", "labels": ["archaic"]}], "gender": "f", "checked_against": "Wikisłownik"}
 {"lemma": "suplika", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "petition", "labels": ["archaic"]}], "gender": "f"}
 {"lemma": "szalbierstwo", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "fraud, swindle"}], "gender": "n"}
 {"lemma": "szaliczek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little scarf", "labels": ["diminutive"]}], "gender": "m_inan"}
@@ -259,7 +259,7 @@
 {"lemma": "teleport", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "teleport"}], "gender": "m_inan"}
 {"lemma": "temerczyk", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "Temerian (person from Temeria)"}]}
 {"lemma": "ting", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "thing, ting (Scandinavian assembly)", "labels": ["historical"]}]}
-{"lemma": "traktament", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "treatment, hospitality; fare", "labels": ["archaic"]}], "gender": "m_inan"}
+{"lemma": "traktament", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "treatment, hospitality; fare, feast", "labels": ["archaic"]}, {"definition_en": "pay, wages", "labels": ["archaic"]}], "gender": "m_inan", "checked_against": "Wikisłownik"}
 {"lemma": "trochu", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "a little", "labels": ["dialectal"]}]}
 {"lemma": "trzosik", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little money belt, purse", "labels": ["diminutive"]}], "gender": "m_inan"}
 {"lemma": "tuktukać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to tap, to knock (like a woodpecker)"}]}
@@ -298,7 +298,7 @@
 {"lemma": "wypromieniować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to radiate (out)"}], "aspect": "perfective"}
 {"lemma": "wypruwać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to rip out; wypruwać sobie żyły – to work oneself to the bone"}], "aspect": "imperfective"}
 {"lemma": "wyraziciel", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "spokesman, exponent"}], "gender": "m_pers"}
-{"lemma": "wyrzezać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to carve out (wyrzezany – carved)"}], "aspect": "perfective"}
+{"lemma": "wyrzezać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to carve out (wyrzezany – carved)"}, {"definition_en": "to slaughter, to massacre", "labels": ["archaic"]}], "aspect": "perfective", "checked_against": "Wikisłownik"}
 {"lemma": "wysepka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "islet", "labels": ["diminutive"]}], "gender": "f"}
 {"lemma": "wyspiarka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "islander (woman)"}], "gender": "f"}
 {"lemma": "wyszabrować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to loot", "labels": ["archaic"]}], "aspect": "perfective"}

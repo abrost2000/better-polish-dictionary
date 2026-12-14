@@ -81,7 +81,7 @@
 {"lemma": "jeziorko", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "small lake, pond", "labels": ["diminutive"]}], "gender": "n"}
 {"lemma": "kaczeńcowy", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "marsh marigold (adj.); bright yellow"}]}
 {"lemma": "kamieniczka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "small townhouse", "labels": ["diminutive"]}], "gender": "f"}
-{"lemma": "kantorek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "small office, counting room"}], "gender": "m_inan"}
+{"lemma": "kantorek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "small office, counting room"}, {"definition_en": "large writing desk (for papers)", "labels": ["dated"]}], "gender": "m_inan", "checked_against": "Wikisłownik"}
 {"lemma": "karosz", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "black horse"}], "gender": "m_anim"}
 {"lemma": "karykaturalnie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "grotesquely, like a caricature"}]}
 {"lemma": "karzełek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little dwarf, midget", "labels": ["diminutive"]}], "gender": "m_pers"}
@@ -179,7 +179,7 @@
 {"lemma": "nilfgaardczyk", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "Nilfgaardian (person from Nilfgaard)"}]}
 {"lemma": "nilfgaardzki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "Nilfgaardian (adjective from the place name)"}]}
 {"lemma": "niteczka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little thread", "labels": ["diminutive"]}], "gender": "f"}
-{"lemma": "nocnica", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "night hag (demon of Slavic folklore that torments children at night)", "labels": ["folklore"]}], "gender": "f"}
+{"lemma": "nocnica", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "night hag (demon of Slavic folklore that torments children at night)", "labels": ["folklore"]}, {"definition_en": "harlot", "labels": ["Old Polish"]}], "gender": "f", "checked_against": "Wikisłownik"}
 {"lemma": "novigradczyk", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "person from Novigrad"}]}
 {"lemma": "nowiuśki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "brand new", "labels": ["diminutive"]}]}
 {"lemma": "nożyk", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little knife, penknife", "labels": ["diminutive"]}], "gender": "m_inan"}
@@ -368,7 +368,7 @@
 {"lemma": "sturlać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to roll down"}, {"definition_en": "sturlać się – to roll down"}], "aspect": "perfective"}
 {"lemma": "stężały", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "stiffened, set, rigid"}]}
 {"lemma": "sylfida", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "sylph", "labels": ["literary"]}], "gender": "f"}
-{"lemma": "syrenka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little mermaid, mermaid", "labels": ["diminutive"]}], "gender": "f"}
+{"lemma": "syrenka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little mermaid, mermaid"}, {"definition_en": "Syrena (Polish car)", "labels": ["colloquial"]}], "gender": "f", "checked_against": "Wikisłownik"}
 {"lemma": "szamerunek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "frogging, braiding (on a coat)"}], "gender": "m_inan"}
 {"lemma": "szkatułka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "casket, small box"}], "gender": "f"}
 {"lemma": "szpareczka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little crack, slit", "labels": ["diminutive"]}], "gender": "f"}

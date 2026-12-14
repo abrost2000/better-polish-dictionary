@@ -33,7 +33,7 @@
 {"lemma": "decha", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "plank, board", "labels": ["colloquial"]}], "gender": "f"}
 {"lemma": "delfini", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "dolphin's"}]}
 {"lemma": "delia", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "delia (fur-lined long coat)", "labels": ["historical"]}], "gender": "f"}
-{"lemma": "deprekować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to deprecate", "labels": ["archaic"]}], "aspect": "biaspectual"}
+{"lemma": "deprekować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to apologise formally (before witnesses)", "labels": ["archaic"]}], "aspect": "biaspectual", "checked_against": "Wikisłownik"}
 {"lemma": "diablątko", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little devil, imp", "labels": ["diminutive"]}], "gender": "n"}
 {"lemma": "dobrawola", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "only in: z dobrawoli – of one's own free will", "labels": ["archaic"]}], "gender": "f"}
 {"lemma": "dokwaterować", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to billet (additionally)"}], "aspect": "perfective"}
@@ -65,7 +65,7 @@
 {"lemma": "grubaśny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "very thick, very fat", "labels": ["jocular"]}]}
 {"lemma": "grubiutki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "nice and thick, chubby", "labels": ["diminutive"]}]}
 {"lemma": "grzbiecik", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little back, spine (of a book)", "labels": ["diminutive"]}], "gender": "m_inan"}
-{"lemma": "gwarek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "miner", "labels": ["archaic"]}], "gender": "m_pers"}
+{"lemma": "gwarek", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "miner (holding a licence to dig ore)", "labels": ["archaic"]}, {"definition_en": "starling (bird)"}], "gender": "m_pers", "checked_against": "Wikisłownik"}
 {"lemma": "gwiaździście", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "in a star shape, radially"}]}
 {"lemma": "hamadriada", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "hamadryad (tree nymph)"}], "gender": "f"}
 {"lemma": "hex", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "hex, spell (heksy – hexes)"}], "gender": "m_anim"}
@@ -82,7 +82,7 @@
 {"lemma": "jałmużnictwo", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "almsgiving", "labels": ["archaic"]}], "gender": "n"}
 {"lemma": "jurament", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "oath", "labels": ["archaic"]}], "gender": "m_inan"}
 {"lemma": "kamerjunkier", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "gentleman of the bedchamber", "labels": ["historical"]}], "gender": "m_pers"}
-{"lemma": "kancona", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "canzone (song)"}], "gender": "f"}
+{"lemma": "kancona", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "canzone, canzona (song or instrumental piece)"}], "gender": "f", "checked_against": "Wikisłownik"}
 {"lemma": "kapryśnica", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "capricious woman"}], "gender": "f"}
 {"lemma": "karier", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "only in: w karier – at full gallop"}], "gender": "m_inan"}
 {"lemma": "karkołomnie", "pos": "adverb", "_source": "claude", "senses": [{"definition_en": "breakneck, recklessly"}]}
@@ -212,7 +212,7 @@
 {"lemma": "petentka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "(female) petitioner, applicant"}], "gender": "f"}
 {"lemma": "petrel", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "petrel (seabird)"}], "gender": "m_anim"}
 {"lemma": "pieszczotka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "pet, darling", "labels": ["diminutive"]}], "gender": "f"}
-{"lemma": "piesznia", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "ice chisel, ice pick (for cutting holes in ice)"}], "gender": "f"}
+{"lemma": "piesznia", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "chisel-axe (for hollowing out tree beehives; also used to cut holes in ice)"}], "gender": "f", "checked_against": "Wikisłownik"}
 {"lemma": "piwniczka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little cellar", "labels": ["diminutive"]}], "gender": "f"}
 {"lemma": "piętnastolatka", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "fifteen-year-old girl"}], "gender": "f"}
 {"lemma": "placenta", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "placenta"}], "gender": "f"}
@@ -268,7 +268,7 @@
 {"lemma": "przeryć", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to dig through, to plough up"}], "aspect": "perfective"}
 {"lemma": "przesławny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "most illustrious"}]}
 {"lemma": "przetrawić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to digest"}], "aspect": "perfective"}
-{"lemma": "przeważny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "predominant"}]}
+{"lemma": "przeważny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "predominant"}, {"definition_en": "brave, daring", "labels": ["Old Polish"]}], "checked_against": "Wikisłownik"}
 {"lemma": "prześledzić", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to trace, to follow"}], "aspect": "perfective"}
 {"lemma": "przyginać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to bend down"}], "aspect": "imperfective"}
 {"lemma": "przygraniczny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "border (adj.)"}]}
@@ -339,7 +339,7 @@
 {"lemma": "szczwalnia", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "kennel (for hunting dogs)", "labels": ["archaic"]}], "gender": "f"}
 {"lemma": "szczwać", "pos": "verb", "_source": "claude", "senses": [{"definition_en": "to set (dogs) on, to hunt with dogs", "labels": ["archaic"]}], "aspect": "imperfective"}
 {"lemma": "sześciozębny", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "six-pronged"}]}
-{"lemma": "szołdra", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "ham", "labels": ["archaic"]}], "gender": "f"}
+{"lemma": "szołdra", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "ham", "labels": ["archaic"]}, {"definition_en": "pig, scoundrel (insult)", "labels": ["archaic"]}], "gender": "f", "checked_against": "Wikisłownik"}
 {"lemma": "szpiclostwo", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "snooping, informing"}], "gender": "n"}
 {"lemma": "sztyfcik", "pos": "noun", "_source": "claude", "senses": [{"definition_en": "little pin, stub", "labels": ["diminutive"]}], "gender": "m_inan"}
 {"lemma": "słodziutki", "pos": "adjective", "_source": "claude", "senses": [{"definition_en": "sweet as can be", "labels": ["diminutive"]}]}

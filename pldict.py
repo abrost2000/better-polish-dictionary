@@ -187,3 +187,10 @@ def describe_tags(tags):
 GENDER_LABELS = {"m_pers": "m. pers.", "m_anim": "m. anim.", "m_inan": "m. inan.",
                  "f": "f.", "n": "n.", "pl": "pl. only"}
 ASPECT_LABELS = {"imperfective": "impf.", "perfective": "pf.", "biaspectual": "impf./pf."}
+
+
+def sense_text(sense):
+    """(text, is_polish) for a sense: English definition, or Wikisłownik's Polish one."""
+    if sense.get("definition_en"):
+        return sense["definition_en"], False
+    return sense.get("definition_pl", ""), True
